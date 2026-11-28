@@ -11,7 +11,7 @@ import {
   Sparkles,
   RotateCcw
 } from 'lucide-react';
-import { pickLang } from '../i18n/translations';
+import { pickLang, translations } from '../i18n/translations';
 import { getExtendedForcesForYear } from '../data/registry';
 
 const MODEL_ID = 'Qwen2.5-3B-Instruct-q4f16_1-MLC';
@@ -65,6 +65,11 @@ const UI_TEXT = {
   }
 };
 
+function getForceLabel(forceKey, lang) {
+  const dict = translations?.[lang] || translations?.pl || {};
+  return dict.forceFullNames?.[forceKey] || dict.forces?.[forceKey] || forceKey;
+}
+
 function resolveForcesForEntry(companyId, entry, includeExtended) {
   if (!entry) return { forces: {}, isExtended: false };
   const baseForces = entry.forces || {};
@@ -87,7 +92,7 @@ function formatEntryBlock(companyId, entry, tag, lang, includeExtended) {
   const { forces, isExtended } = resolveForcesForEntry(companyId, entry, includeExtended);
 
   const forcesLines = Object.entries(forces)
-    .map(([k, v]) => `  - ${k}: ${v?.score ?? '?'}/5 (${pickLang(v?.rationale, lang)})`)
+    .map(([k, v]) => `  - ${getForceLabel(k, lang)}: ${v?.score ?? '?'}/5 (${pickLang(v?.rationale, lang)})`)
     .join('\n');
 
   const segmentsLines = (entry.segments || [])
@@ -95,21 +100,25 @@ function formatEntryBlock(companyId, entry, tag, lang, includeExtended) {
     .join('\n');
 
   const forcesHeader = isExtended
-    ? '9 Obszarów (5 Sił Portera + 4 Obszary Rozszerzone) / 9 Areas:'
-    : '5 Sił Portera / Five Forces:';
+    ? (lang === 'en'
+        ? '9 Areas (5 Porter Forces + 4 Extended Areas):'
+        : '9 Obszarów (5 Sił Portera + 4 Obszary Rozszerzone):')
+    : (lang === 'en'
+        ? '5 Porter Forces:'
+        : '5 Sił Portera:');
 
   return [
-    `=== ${tag}: ROK / YEAR ${entry.year} (${pickLang(entry.fiscalLabel, lang)}) ===`,
+    `=== ${tag}: ${lang === 'en' ? 'YEAR' : 'ROK'} ${entry.year} (${pickLang(entry.fiscalLabel, lang)}) ===`,
     `Era: ${pickLang(entry.era, lang)}`,
-    `Podsumowanie / Summary: ${pickLang(entry.summary, lang)}`,
-    `Przychody / Revenue: ${pickLang(kpis.revenue, lang)}`,
-    `Dynamika YoY: ${kpis.yoy || 'N/A'}`,
-    `Marża brutto / Gross Margin: ${kpis.grossMargin || 'N/A'}`,
-    `Marża operacyjna / Operating Margin: ${kpis.opMargin || 'N/A'}`,
-    `Zysk netto / Net Income: ${pickLang(kpis.netIncome, lang)}`,
-    `R&D / Operacje: ${pickLang(kpis.rnd, lang)}`,
-    `Katalizator / Catalyst: ${pickLang(kpis.catalyst, lang)}`,
-    segmentsLines ? `Segmenty / Segments:\n${segmentsLines}` : '',
+    `${lang === 'en' ? 'Summary' : 'Podsumowanie'}: ${pickLang(entry.summary, lang)}`,
+    `${lang === 'en' ? 'Revenue' : 'Przychody'}: ${pickLang(kpis.revenue, lang)}`,
+    `${lang === 'en' ? 'YoY Growth' : 'Dynamika YoY'}: ${kpis.yoy || 'N/A'}`,
+    `${lang === 'en' ? 'Gross Margin' : 'Marża brutto'}: ${kpis.grossMargin || 'N/A'}`,
+    `${lang === 'en' ? 'Operating Margin' : 'Marża operacyjna'}: ${kpis.opMargin || 'N/A'}`,
+    `${lang === 'en' ? 'Net Income' : 'Zysk netto'}: ${pickLang(kpis.netIncome, lang)}`,
+    `${lang === 'en' ? 'R&D / Operations' : 'R&D / Operacje'}: ${pickLang(kpis.rnd, lang)}`,
+    `${lang === 'en' ? 'Catalyst' : 'Katalizator'}: ${pickLang(kpis.catalyst, lang)}`,
+    segmentsLines ? `${lang === 'en' ? 'Segments' : 'Segmenty'}:\n${segmentsLines}` : '',
     forcesLines ? `${forcesHeader}\n${forcesLines}` : ''
   ]
     .filter(Boolean)
@@ -122,34 +131,46 @@ function buildTargetedContext(company, currentEntry, compareEntry, userQuery, la
   const blocks = [];
   const includedYears = new Set();
 
+  const requestedLabel = lang === 'en' ? 'REQUESTED YEAR' : 'ZAPYTANY ROK';
+  const activeLabel = lang === 'en' ? 'ACTIVE SLIDER YEAR' : 'AKTYWNY ROK NA SUWAKU';
+  const compareLabel = lang === 'en' ? 'COMPARISON YEAR' : 'ROK PORÓWNYWANY';
+
   mentionedYears.forEach((yr) => {
     const found = timeline.find((item) => item.year === yr);
     if (found && !includedYears.has(found.year)) {
-      blocks.push(formatEntryBlock(company.id, found, 'ZAPYTANY ROK / REQUESTED YEAR', lang, includeExtended));
+      blocks.push(formatEntryBlock(company.id, found, requestedLabel, lang, includeExtended));
       includedYears.add(found.year);
     }
   });
 
   if (currentEntry && !includedYears.has(currentEntry.year)) {
-    blocks.push(formatEntryBlock(company.id, currentEntry, 'AKTYWNY ROK NA SUWAKU / ACTIVE SLIDER YEAR', lang, includeExtended));
+    blocks.push(formatEntryBlock(company.id, currentEntry, activeLabel, lang, includeExtended));
     includedYears.add(currentEntry.year);
   }
 
   if (compareEntry && !includedYears.has(compareEntry.year)) {
-    blocks.push(formatEntryBlock(company.id, compareEntry, 'ROK PORÓWNYWANY / COMPARISON YEAR', lang, includeExtended));
+    blocks.push(formatEntryBlock(company.id, compareEntry, compareLabel, lang, includeExtended));
     includedYears.add(compareEntry.year);
   }
 
   const firstYear = timeline[0]?.year ?? '';
   const lastYear = timeline[timeline.length - 1]?.year ?? '';
 
-  return [
-    `SPÓŁKA / COMPANY: ${company.name} (${company.ticker})`,
-    `SEKTOR / SECTOR: ${pickLang(company.sector, lang)}`,
-    `DOSTĘPNY ZAKRES LAT / AVAILABLE YEARS: ${firstYear}–${lastYear}`,
-    '',
-    ...blocks
-  ].join('\n\n');
+  return lang === 'en'
+    ? [
+        `COMPANY: ${company.name} (${company.ticker})`,
+        `SECTOR: ${pickLang(company.sector, lang)}`,
+        `AVAILABLE YEARS: ${firstYear}–${lastYear}`,
+        '',
+        ...blocks
+      ].join('\n\n')
+    : [
+        `SPÓŁKA: ${company.name} (${company.ticker})`,
+        `SEKTOR: ${pickLang(company.sector, lang)}`,
+        `DOSTĘPNY ZAKRES LAT: ${firstYear}–${lastYear}`,
+        '',
+        ...blocks
+      ].join('\n\n');
 }
 
 export default function ChatWidget({ company, currentEntry, compareEntry, lang, isExtendedActive = false }) {
