@@ -82,7 +82,7 @@ export const translations = {
       complementors: 'Complementors',
       regulation: 'Regulation',
       labor: 'Labor',
-      disruption: 'Disruption'
+      disruption: 'Technology'
     },
     forceFullNames: {
       rivalry: 'Competitive rivalry within industry',
@@ -93,7 +93,7 @@ export const translations = {
       complementors: 'Complementors and ecosystem',
       regulation: 'Government, regulation and geopolitics',
       labor: 'Labor unions and talent market',
-      disruption: 'Disruptive technology velocity'
+      disruption: 'Technology and innovation velocity'
     },
     levels: {
       1: 'Very low pressure',
