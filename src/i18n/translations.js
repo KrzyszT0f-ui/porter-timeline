@@ -29,7 +29,7 @@ export const translations = {
       newEntrants: 'Nowe wejścia',
       complementors: 'Komplementorzy',
       regulation: 'Regulacje',
-      labor: 'Rynek pracy',
+      endUser: 'Użytkownicy końcowi',
       disruption: 'Technologia'
     },
     forceFullNames: {
@@ -40,7 +40,7 @@ export const translations = {
       newEntrants: 'Groźba nowych wejść',
       complementors: 'Komplementorzy i ekosystem',
       regulation: 'Regulacje, państwo i geopolityka',
-      labor: 'Związki zawodowe i rynek pracy',
+      endUser: 'Siła przetargowa użytkowników końcowych',
       disruption: 'Tempo zmian technologicznych'
     },
     levels: {
@@ -81,7 +81,7 @@ export const translations = {
       newEntrants: 'New entrants',
       complementors: 'Complementors',
       regulation: 'Regulation',
-      labor: 'Labor',
+      endUser: 'End User',
       disruption: 'Technology'
     },
     forceFullNames: {
@@ -92,7 +92,7 @@ export const translations = {
       newEntrants: 'Threat of new entrants',
       complementors: 'Complementors and ecosystem',
       regulation: 'Government, regulation and geopolitics',
-      labor: 'Labor unions and talent market',
+      endUser: 'Bargaining power of end users',
       disruption: 'Technology and innovation velocity'
     },
     levels: {
