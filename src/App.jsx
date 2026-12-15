@@ -16,7 +16,13 @@ import { translations, pickLang } from './i18n/translations';
 import ChatWidget from './components/ChatWidget';
 
 const CLASSIC_FORCE_KEYS = ['rivalry', 'suppliers', 'buyers', 'substitutes', 'newEntrants'];
-const EXTENDED_FORCE_KEYS = ['complementors', 'regulation', 'labor', 'disruption'];
+const EXTENDED_FORCE_KEYS = ['complementors', 'regulation', 'endUser', 'disruption'];
+
+function CompanyIcon({ companyId }) {
+  if (companyId === 'spot') return <Radio className="w-5 h-5" />;
+  if (companyId === 'rya') return <Plane className="w-5 h-5" />;
+  return <Cpu className="w-5 h-5" />;
+}
 
 function FiveForcesRadar({
   forceKeys,
@@ -45,13 +51,17 @@ function FiveForcesRadar({
     };
   };
 
-  const currentPoints = forceKeys.map((key, idx) => getPoint(idx, currentForces[key]?.score || 1));
+  const currentPoints = forceKeys.map((key, idx) =>
+    getPoint(idx, currentForces?.[key]?.score || 1)
+  );
   const currentPolygon = currentPoints.map((p) => `${p.x},${p.y}`).join(' ');
 
   const comparePoints = compareForces
-    ? forceKeys.map((key, idx) => getPoint(idx, compareForces[key]?.score || 1))
+    ? forceKeys.map((key, idx) => getPoint(idx, compareForces?.[key]?.score || 1))
     : null;
-  const comparePolygon = comparePoints ? comparePoints.map((p) => `${p.x},${p.y}`).join(' ') : '';
+  const comparePolygon = comparePoints
+    ? comparePoints.map((p) => `${p.x},${p.y}`).join(' ')
+    : '';
 
   return (
     <div className="flex flex-col items-center justify-center w-full">
@@ -147,82 +157,83 @@ function FiveForcesRadar({
 }
 
 function RevenueChart({ timeline, activeIndex, onSelectIndex, isLog, accentColor }) {
-  const width = 460;
-  const height = 160;
-  const padX = 28;
-  const padY = 20;
+  if (!timeline || timeline.length === 0) return null;
 
-  const values = timeline.map((d) => Math.max(d.kpis.revenueNum || 0.001, 0.01));
-  const transformed = isLog ? values.map((v) => Math.log10(v + 0.1)) : values;
-
-  const minVal = Math.min(...transformed);
-  const maxVal = Math.max(...transformed);
-  const range = maxVal - minVal || 1;
-
-  const coords = transformed.map((val, idx) => {
-    const x = padX + (idx / Math.max(timeline.length - 1, 1)) * (width - padX * 2);
-    const y = height - padY - ((val - minVal) / range) * (height - padY * 2);
-    return { x, y, year: timeline[idx].year, label: timeline[idx].kpis.revenue };
+  const numericValues = timeline.map((item) => {
+    const num = item.kpis?.revenueNum;
+    if (typeof num === 'number' && !Number.isNaN(num) && num > 0) {
+      return num;
+    }
+    const parsed = parseFloat(
+      String(item.kpis?.revenue?.en || item.kpis?.revenue?.pl || '1').replace(/[^0-9.]/g, '')
+    );
+    return Math.max(0.001, parsed || 1);
   });
 
-  const polyline = coords.map((c) => `${c.x},${c.y}`).join(' ');
-  const activeCoord = coords[activeIndex] || coords[0];
+  const transformed = numericValues.map((v) => (isLog ? Math.log10(v) : v));
+  const minVal = Math.min(...transformed);
+  const maxVal = Math.max(...transformed);
+  const span = Math.max(0.0001, maxVal - minVal);
+
+  const width = 560;
+  const height = 140;
+  const padX = 24;
+  const padY = 20;
+
+  const coords = timeline.map((item, idx) => {
+    const x =
+      timeline.length === 1
+        ? width / 2
+        : padX + (idx / (timeline.length - 1)) * (width - padX * 2);
+    const norm = (transformed[idx] - minVal) / span;
+    const y = height - padY - norm * (height - padY * 2);
+    return { x, y, year: item.year, raw: numericValues[idx] };
+  });
+
+  const polylinePoints = coords.map((c) => `${c.x},${c.y}`).join(' ');
 
   return (
-    <svg viewBox={`0 0 ${width} ${height}`} className="w-full h-40 overflow-visible select-none">
-      {activeCoord && (
-        <line
-          x1={activeCoord.x}
-          y1={padY / 2}
-          x2={activeCoord.x}
-          y2={height - padY}
-          stroke="var(--text-secondary)"
-          strokeWidth="1"
-          strokeDasharray="3,3"
+    <div className="w-full overflow-x-auto">
+      <svg viewBox={`0 0 ${width} ${height}`} className="w-full h-36 select-none">
+        <polyline
+          fill="none"
+          stroke={accentColor}
+          strokeWidth="2.5"
+          points={polylinePoints}
         />
-      )}
-
-      <polyline
-        fill="none"
-        stroke={accentColor}
-        strokeWidth="2.5"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        points={polyline}
-      />
-
-      {coords.map((c, idx) => {
-        const isActive = idx === activeIndex;
-        return (
-          <g
-            key={c.year}
-            onClick={() => onSelectIndex(idx)}
-            className="cursor-pointer"
-          >
-            <circle
-              cx={c.x}
-              cy={c.y}
-              r={isActive ? 6 : 3.5}
-              fill={isActive ? 'var(--text-primary)' : accentColor}
-              stroke="var(--bg-main)"
-              strokeWidth="1.5"
-            />
-            {(timeline.length <= 14 || idx % 2 === 0 || idx === timeline.length - 1 || isActive) && (
-              <text
-                x={c.x}
-                y={height - 4}
-                textAnchor="middle"
-                fill={isActive ? accentColor : 'var(--text-secondary)'}
-                fontSize={timeline.length > 14 ? '9' : '10'}
-                fontWeight={isActive ? '700' : '400'}
-              >
-                {timeline.length > 14 ? `'${String(c.year).slice(-2)}` : c.year}
-              </text>
-            )}
-          </g>
-        );
-      })}
-    </svg>
+        {coords.map((c, idx) => {
+          const isActive = idx === activeIndex;
+          return (
+            <g
+              key={c.year}
+              onClick={() => onSelectIndex(idx)}
+              className="cursor-pointer"
+            >
+              <circle
+                cx={c.x}
+                cy={c.y}
+                r={isActive ? 6 : 3.5}
+                fill={isActive ? 'var(--text-primary)' : accentColor}
+                stroke="var(--bg-main)"
+                strokeWidth="1.5"
+              />
+              {isActive && (
+                <text
+                  x={c.x}
+                  y={Math.max(12, c.y - 10)}
+                  textAnchor="middle"
+                  fill="var(--text-primary)"
+                  fontSize="10"
+                  fontWeight="700"
+                >
+                  {c.year}
+                </text>
+              )}
+            </g>
+          );
+        })}
+      </svg>
+    </div>
   );
 }
 
@@ -232,8 +243,8 @@ export default function App() {
   const [yearIndex, setYearIndex] = useState(0);
   const [compareIndex, setCompareIndex] = useState(null);
   const [selectedForce, setSelectedForce] = useState('rivalry');
-  const [isLogScale, setIsLogScale] = useState(true);
   const [forceMode, setForceMode] = useState('classic');
+  const [isLogScale, setIsLogScale] = useState(true);
 
   const company = useMemo(() => getCompanyById(companyId), [companyId]);
   const t = translations[lang] || translations.pl;
@@ -288,7 +299,6 @@ export default function App() {
     () => getExtendedForcesForYear(company.id, currentEntry.year),
     [company.id, currentEntry.year]
   );
-
   const extendedForCompare = useMemo(
     () => (compareEntry ? getExtendedForcesForYear(company.id, compareEntry.year) : null),
     [company.id, compareEntry]
@@ -301,6 +311,12 @@ export default function App() {
     () => (isExtendedActive ? [...CLASSIC_FORCE_KEYS, ...EXTENDED_FORCE_KEYS] : CLASSIC_FORCE_KEYS),
     [isExtendedActive]
   );
+
+  useEffect(() => {
+    if (!activeForceKeys.includes(selectedForce)) {
+      setSelectedForce('rivalry');
+    }
+  }, [activeForceKeys, selectedForce]);
 
   const mergedCurrentForces = useMemo(
     () => (isExtendedActive ? { ...currentEntry.forces, ...extendedForCurrent } : currentEntry.forces),
@@ -315,17 +331,8 @@ export default function App() {
     return compareEntry.forces;
   }, [isExtendedActive, compareEntry, extendedForCompare]);
 
-  useEffect(() => {
-    if (!activeForceKeys.includes(selectedForce)) {
-      setSelectedForce('rivalry');
-    }
-  }, [activeForceKeys, selectedForce]);
-
-  const effectiveSelectedForce = activeForceKeys.includes(selectedForce) ? selectedForce : 'rivalry';
-  const activeForceData = mergedCurrentForces[effectiveSelectedForce] || mergedCurrentForces.rivalry;
-  const compareForceData = mergedCompareForces
-    ? (mergedCompareForces[effectiveSelectedForce] || mergedCompareForces.rivalry)
-    : null;
+  const activeForceKeySafe = activeForceKeys.includes(selectedForce) ? selectedForce : 'rivalry';
+  const activeForceData = mergedCurrentForces?.[activeForceKeySafe] || mergedCurrentForces?.rivalry;
 
   const toggleCompare = () => {
     if (compareIndex !== null) {
@@ -343,15 +350,22 @@ export default function App() {
     >
       <header
         className="sticky top-0 z-30 border-b backdrop-blur-md"
-        style={{ backgroundColor: 'color-mix(in srgb, var(--bg-main) 88%, transparent)', borderColor: 'var(--border-subtle)' }}
+        style={{
+          backgroundColor: 'color-mix(in srgb, var(--bg-main) 88%, transparent)',
+          borderColor: 'var(--border-subtle)'
+        }}
       >
         <div className="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-3">
             <div
               className="w-9 h-9 rounded-lg flex items-center justify-center font-bold"
-              style={{ backgroundColor: 'var(--accent-soft)', color: 'var(--accent)', border: '1px solid var(--accent)' }}
+              style={{
+                backgroundColor: 'var(--accent-soft)',
+                color: 'var(--accent)',
+                border: '1px solid var(--accent)'
+              }}
             >
-              {company.id === 'spot' ? <Radio className="w-5 h-5" /> : company.id === 'rya' ? <Plane className="w-5 h-5" /> : <Cpu className="w-5 h-5" />}
+              <CompanyIcon companyId={company.id} />
             </div>
             <div>
               <h1 className="text-base sm:text-lg font-bold tracking-tight leading-tight">
@@ -391,7 +405,11 @@ export default function App() {
               }}
             >
               {COMPANIES.map((c) => (
-                <option key={c.id} value={c.id}>
+                <option
+                  key={c.id}
+                  value={c.id}
+                  style={{ backgroundColor: c.theme?.bgCard || '#111111', color: '#ffffff' }}
+                >
                   {c.ticker} — {c.name}
                 </option>
               ))}
@@ -422,7 +440,10 @@ export default function App() {
         >
           <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
             <div className="flex flex-wrap items-center gap-2.5">
-              <span className="text-3xl sm:text-4xl font-extrabold tracking-tight" style={{ color: 'var(--text-primary)' }}>
+              <span
+                className="text-3xl sm:text-4xl font-extrabold tracking-tight"
+                style={{ color: 'var(--text-primary)' }}
+              >
                 {currentEntry.year}
               </span>
               <span
@@ -462,7 +483,11 @@ export default function App() {
                   style={{ color: 'var(--text-primary)' }}
                 >
                   {company.timeline.map((item, idx) => (
-                    <option key={item.year} value={idx} style={{ backgroundColor: '#111111' }}>
+                    <option
+                      key={item.year}
+                      value={idx}
+                      style={{ backgroundColor: company.theme?.bgCard || '#111111', color: '#ffffff' }}
+                    >
                       {item.year}
                     </option>
                   ))}
@@ -476,48 +501,90 @@ export default function App() {
           </p>
 
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
-            <div className="p-3 rounded-lg border" style={{ backgroundColor: 'var(--bg-card-elevated)', borderColor: 'var(--border-subtle)' }}>
-              <div className="text-[10px] font-bold tracking-wider uppercase mb-1" style={{ color: 'var(--text-secondary)' }}>
+            <div
+              className="p-3 rounded-lg border"
+              style={{ backgroundColor: 'var(--bg-card-elevated)', borderColor: 'var(--border-subtle)' }}
+            >
+              <div
+                className="text-[10px] font-bold tracking-wider uppercase mb-1"
+                style={{ color: 'var(--text-secondary)' }}
+              >
                 {t.kpiRevenue}
               </div>
-              <div className="text-sm sm:text-base font-extrabold">{pickLang(currentEntry.kpis.revenue, lang)}</div>
-              {currentEntry.kpis.yoy && (
+              <div className="text-sm sm:text-base font-extrabold">
+                {pickLang(currentEntry.kpis.revenue, lang)}
+              </div>
+              {currentEntry.kpis.yoy && currentEntry.kpis.yoy !== 'N/A' && (
                 <div className="text-xs font-semibold mt-0.5" style={{ color: 'var(--accent)' }}>
                   {currentEntry.kpis.yoy} r/r
                 </div>
               )}
             </div>
 
-            <div className="p-3 rounded-lg border" style={{ backgroundColor: 'var(--bg-card-elevated)', borderColor: 'var(--border-subtle)' }}>
-              <div className="text-[10px] font-bold tracking-wider uppercase mb-1" style={{ color: 'var(--text-secondary)' }}>
+            <div
+              className="p-3 rounded-lg border"
+              style={{ backgroundColor: 'var(--bg-card-elevated)', borderColor: 'var(--border-subtle)' }}
+            >
+              <div
+                className="text-[10px] font-bold tracking-wider uppercase mb-1"
+                style={{ color: 'var(--text-secondary)' }}
+              >
                 {t.kpiGrossMargin}
               </div>
               <div className="text-sm sm:text-base font-extrabold">{currentEntry.kpis.grossMargin}</div>
             </div>
 
-            <div className="p-3 rounded-lg border" style={{ backgroundColor: 'var(--bg-card-elevated)', borderColor: 'var(--border-subtle)' }}>
-              <div className="text-[10px] font-bold tracking-wider uppercase mb-1" style={{ color: 'var(--text-secondary)' }}>
+            <div
+              className="p-3 rounded-lg border"
+              style={{ backgroundColor: 'var(--bg-card-elevated)', borderColor: 'var(--border-subtle)' }}
+            >
+              <div
+                className="text-[10px] font-bold tracking-wider uppercase mb-1"
+                style={{ color: 'var(--text-secondary)' }}
+              >
                 {t.kpiOpMargin}
               </div>
               <div className="text-sm sm:text-base font-extrabold">{currentEntry.kpis.opMargin}</div>
             </div>
 
-            <div className="p-3 rounded-lg border" style={{ backgroundColor: 'var(--bg-card-elevated)', borderColor: 'var(--border-subtle)' }}>
-              <div className="text-[10px] font-bold tracking-wider uppercase mb-1" style={{ color: 'var(--text-secondary)' }}>
+            <div
+              className="p-3 rounded-lg border"
+              style={{ backgroundColor: 'var(--bg-card-elevated)', borderColor: 'var(--border-subtle)' }}
+            >
+              <div
+                className="text-[10px] font-bold tracking-wider uppercase mb-1"
+                style={{ color: 'var(--text-secondary)' }}
+              >
                 {t.kpiNetIncome}
               </div>
-              <div className="text-sm sm:text-base font-extrabold">{pickLang(currentEntry.kpis.netIncome, lang)}</div>
+              <div className="text-sm sm:text-base font-extrabold">
+                {pickLang(currentEntry.kpis.netIncome, lang)}
+              </div>
             </div>
 
-            <div className="p-3 rounded-lg border" style={{ backgroundColor: 'var(--bg-card-elevated)', borderColor: 'var(--border-subtle)' }}>
-              <div className="text-[10px] font-bold tracking-wider uppercase mb-1" style={{ color: 'var(--text-secondary)' }}>
+            <div
+              className="p-3 rounded-lg border"
+              style={{ backgroundColor: 'var(--bg-card-elevated)', borderColor: 'var(--border-subtle)' }}
+            >
+              <div
+                className="text-[10px] font-bold tracking-wider uppercase mb-1"
+                style={{ color: 'var(--text-secondary)' }}
+              >
                 {t.kpiRnd}
               </div>
-              <div className="text-sm sm:text-base font-extrabold">{pickLang(currentEntry.kpis.rnd, lang)}</div>
+              <div className="text-xs sm:text-sm font-extrabold leading-snug">
+                {pickLang(currentEntry.kpis.rnd, lang)}
+              </div>
             </div>
 
-            <div className="p-3 rounded-lg border" style={{ backgroundColor: 'var(--bg-card-elevated)', borderColor: 'var(--border-subtle)' }}>
-              <div className="text-[10px] font-bold tracking-wider uppercase mb-1" style={{ color: 'var(--text-secondary)' }}>
+            <div
+              className="p-3 rounded-lg border"
+              style={{ backgroundColor: 'var(--bg-card-elevated)', borderColor: 'var(--border-subtle)' }}
+            >
+              <div
+                className="text-[10px] font-bold tracking-wider uppercase mb-1"
+                style={{ color: 'var(--text-secondary)' }}
+              >
                 {t.kpiCatalyst}
               </div>
               <div className="text-xs sm:text-sm font-bold leading-snug" style={{ color: 'var(--accent)' }}>
@@ -533,9 +600,9 @@ export default function App() {
             style={{ backgroundColor: 'var(--bg-card)', borderColor: 'var(--border-subtle)' }}
           >
             <div>
-              <div className="flex flex-wrap items-center justify-between gap-2 mb-1">
+              <div className="flex items-center justify-between gap-2 mb-1">
                 <h2 className="text-sm font-bold">
-                  {isExtendedActive ? (t.radarExtendedTitle || 'Profil 9 Obszarów') : t.radarTitle} ({currentEntry.year})
+                  {isExtendedActive ? t.radarExtendedTitle : t.radarTitle} ({currentEntry.year})
                 </h2>
                 <div className="flex items-center gap-2">
                   {hasExtendedForYear && (
@@ -552,7 +619,7 @@ export default function App() {
                           color: !isExtendedActive ? 'var(--accent-contrast)' : 'var(--text-secondary)'
                         }}
                       >
-                        {t.modeClassic || '5 sił'}
+                        {t.modeClassic}
                       </button>
                       <button
                         type="button"
@@ -563,7 +630,7 @@ export default function App() {
                           color: isExtendedActive ? 'var(--accent-contrast)' : 'var(--text-secondary)'
                         }}
                       >
-                        {t.modeExtended || '9 obszarów'}
+                        {t.modeExtended}
                       </button>
                     </div>
                   )}
@@ -572,6 +639,7 @@ export default function App() {
                   </span>
                 </div>
               </div>
+
               <p className="text-xs mb-4" style={{ color: 'var(--text-secondary)' }}>
                 {t.radarInstruction}
               </p>
@@ -583,16 +651,16 @@ export default function App() {
                 labels={t.forces}
                 accentColor="var(--accent)"
                 compareColor="var(--compare-accent)"
-                selectedForce={effectiveSelectedForce}
+                selectedForce={activeForceKeySafe}
                 onSelectForce={setSelectedForce}
               />
             </div>
 
             <div className="mt-4 space-y-2">
               {activeForceKeys.map((key) => {
-                const score = mergedCurrentForces[key]?.score || 1;
+                const score = mergedCurrentForces?.[key]?.score || 1;
                 const compScore = mergedCompareForces?.[key]?.score;
-                const isSelected = effectiveSelectedForce === key;
+                const isSelected = activeForceKeySafe === key;
 
                 return (
                   <button
@@ -604,7 +672,10 @@ export default function App() {
                       borderColor: isSelected ? 'var(--accent)' : 'var(--border-subtle)'
                     }}
                   >
-                    <span className="font-semibold" style={{ color: isSelected ? 'var(--accent)' : 'var(--text-primary)' }}>
+                    <span
+                      className="font-semibold"
+                      style={{ color: isSelected ? 'var(--accent)' : 'var(--text-primary)' }}
+                    >
                       {t.forceFullNames[key]}
                     </span>
                     <div className="flex items-center gap-2">
@@ -613,7 +684,10 @@ export default function App() {
                           {compScore}/5 vs
                         </span>
                       )}
-                      <span className="font-extrabold px-2 py-0.5 rounded" style={{ backgroundColor: 'var(--bg-main)', color: 'var(--accent)' }}>
+                      <span
+                        className="font-extrabold px-2 py-0.5 rounded"
+                        style={{ backgroundColor: 'var(--bg-main)', color: 'var(--accent)' }}
+                      >
                         {score}/5
                       </span>
                     </div>
@@ -632,7 +706,7 @@ export default function App() {
                 <div className="flex items-center gap-2">
                   <Layers className="w-4 h-4" style={{ color: 'var(--accent)' }} />
                   <h3 className="text-sm font-bold">
-                    {t.forceFullNames[effectiveSelectedForce]} — {currentEntry.year}
+                    {t.forceFullNames[activeForceKeySafe]} — {currentEntry.year}
                   </h3>
                 </div>
                 <span
@@ -643,30 +717,34 @@ export default function App() {
                     color: 'var(--accent)'
                   }}
                 >
-                  {activeForceData.score}/5 • {t.levels[activeForceData.score]}
+                  {activeForceData?.score || 1}/5 • {t.levels[activeForceData?.score || 1]}
                 </span>
               </div>
 
               <p className="text-sm leading-relaxed mb-4" style={{ color: 'var(--text-primary)' }}>
-                {pickLang(activeForceData.rationale, lang)}
+                {pickLang(activeForceData?.rationale, lang)}
               </p>
 
-              {compareEntry && compareForceData && (
+              {compareEntry && mergedCompareForces?.[activeForceKeySafe] && (
                 <div
                   className="p-3 rounded-lg border mb-4 text-xs"
                   style={{ backgroundColor: 'var(--bg-card-elevated)', borderColor: 'var(--compare-accent)' }}
                 >
                   <div className="font-bold mb-1" style={{ color: 'var(--compare-accent)' }}>
-                    {compareEntry.year} ({compareForceData.score}/5 • {t.levels[compareForceData.score]}):
+                    {compareEntry.year} ({mergedCompareForces[activeForceKeySafe].score}/5 •{' '}
+                    {t.levels[mergedCompareForces[activeForceKeySafe].score]}):
                   </div>
                   <p style={{ color: 'var(--text-secondary)' }}>
-                    {pickLang(compareForceData.rationale, lang)}
+                    {pickLang(mergedCompareForces[activeForceKeySafe].rationale, lang)}
                   </p>
                 </div>
               )}
 
               <div className="pt-3 border-t" style={{ borderColor: 'var(--border-subtle)' }}>
-                <div className="text-[11px] font-bold uppercase tracking-wider mb-3" style={{ color: 'var(--text-secondary)' }}>
+                <div
+                  className="text-[11px] font-bold uppercase tracking-wider mb-3"
+                  style={{ color: 'var(--text-secondary)' }}
+                >
                   {t.segmentTitle} ({pickLang(currentEntry.fiscalLabel, lang)})
                 </div>
                 <div className="space-y-3">
@@ -678,7 +756,10 @@ export default function App() {
                           {pickLang(seg.value, lang)} ({seg.pct}%)
                         </span>
                       </div>
-                      <div className="w-full h-2 rounded-full overflow-hidden" style={{ backgroundColor: 'var(--bg-main)' }}>
+                      <div
+                        className="w-full h-2 rounded-full overflow-hidden"
+                        style={{ backgroundColor: 'var(--bg-main)' }}
+                      >
                         <div
                           className="h-full rounded-full transition-all duration-300"
                           style={{ width: `${seg.pct}%`, backgroundColor: 'var(--accent)' }}
@@ -698,7 +779,8 @@ export default function App() {
                 <div className="flex items-center gap-2">
                   <TrendingUp className="w-4 h-4" style={{ color: 'var(--accent)' }} />
                   <h3 className="text-sm font-bold">
-                    {t.trajectoryTitle} ({company.timeline[0]?.year}–{company.timeline[company.timeline.length - 1]?.year})
+                    {t.trajectoryTitle} ({company.timeline[0]?.year}–
+                    {company.timeline[company.timeline.length - 1]?.year})
                   </h3>
                 </div>
 
@@ -743,7 +825,10 @@ export default function App() {
 
       <footer
         className="fixed bottom-0 left-0 right-0 z-30 border-t backdrop-blur-md"
-        style={{ backgroundColor: 'color-mix(in srgb, var(--bg-main) 92%, transparent)', borderColor: 'var(--border-subtle)' }}
+        style={{
+          backgroundColor: 'color-mix(in srgb, var(--bg-main) 92%, transparent)',
+          borderColor: 'var(--border-subtle)'
+        }}
       >
         <div className="max-w-6xl mx-auto px-4 py-3">
           <div className="flex items-center gap-3">
@@ -760,12 +845,12 @@ export default function App() {
               <div className="flex justify-between text-[9px] sm:text-[11px] font-bold mb-1.5 px-1">
                 {company.timeline.map((item, idx) => (
                   <button
-                    key={company.timeline.length > 14 ? `'${String(item.year).slice(-2)}` : item.year}
+                    key={item.year}
                     onClick={() => setYearIndex(idx)}
                     className="cursor-pointer transition-colors"
                     style={{ color: idx === yearIndex ? 'var(--accent)' : 'var(--text-secondary)' }}
                   >
-                    {item.year}
+                    {company.timeline.length > 14 ? `'${String(item.year).slice(-2)}` : item.year}
                   </button>
                 ))}
               </div>
@@ -796,6 +881,7 @@ export default function App() {
         currentEntry={currentEntry}
         compareEntry={compareEntry}
         lang={lang}
+        isExtendedActive={isExtendedActive}
       />
     </div>
   );
