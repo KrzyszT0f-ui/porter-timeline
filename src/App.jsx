@@ -19,7 +19,7 @@ import { translations, pickLang } from './i18n/translations';
 import ChatWidget from './components/ChatWidget';
 
 const CLASSIC_FORCE_KEYS = ['rivalry', 'suppliers', 'buyers', 'substitutes', 'newEntrants'];
-const EXTENDED_FORCE_KEYS = ['complementors', 'regulation', 'endUser', 'disruption'];
+const EXTENDED_FORCE_KEYS = ['complementors', 'regulation', 'endUser', 'technology'];
 
 const IMPACT_META = {
   helps: {
