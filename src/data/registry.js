@@ -1,5 +1,5 @@
 import nvda from './companies/nvda.json';
-import nvdaExtended from './companies/nvda-extended.json';
+import nvdaExtended from './companies/nvda-technology.json';
 import nvdaEndUser from './companies/nvda-end-user.json';
 import spot from './companies/spot.json';
 import rya from './companies/rya.json';

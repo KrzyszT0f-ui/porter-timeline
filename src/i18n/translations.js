@@ -30,7 +30,7 @@ export const translations = {
       complementors: 'Komplementorzy',
       regulation: 'Regulacje',
       endUser: 'Użytkownicy końcowi',
-      disruption: 'Technologia'
+      technology: 'Technologia'
     },
     forceFullNames: {
       rivalry: 'Rywalizacja wewnątrz sektora',
@@ -41,7 +41,7 @@ export const translations = {
       complementors: 'Komplementorzy i ekosystem',
       regulation: 'Regulacje, państwo i geopolityka',
       endUser: 'Siła przetargowa użytkowników końcowych',
-      disruption: 'Tempo zmian technologicznych'
+      technology: 'Tempo zmian technologicznych'
     },
     levels: {
       1: 'Bardzo niska presja',
@@ -82,7 +82,7 @@ export const translations = {
       complementors: 'Complementors',
       regulation: 'Regulation',
       endUser: 'End User',
-      disruption: 'Technology'
+      technology: 'Technology'
     },
     forceFullNames: {
       rivalry: 'Competitive rivalry within industry',
@@ -93,7 +93,7 @@ export const translations = {
       complementors: 'Complementors and ecosystem',
       regulation: 'Government, regulation and geopolitics',
       endUser: 'Bargaining power of end users',
-      disruption: 'Technology and innovation velocity'
+      technology: 'Technology and innovation velocity'
     },
     levels: {
       1: 'Very low pressure',
