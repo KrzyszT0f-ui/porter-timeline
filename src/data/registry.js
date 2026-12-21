@@ -1,5 +1,5 @@
 import nvda from './companies/nvda.json';
-import nvdaExtended from './companies/nvda-technology.json';
+import nvdaTechnology from './companies/nvda-technology.json';
 import nvdaEndUser from './companies/nvda-end-user.json';
 import spot from './companies/spot.json';
 import rya from './companies/rya.json';
@@ -10,8 +10,8 @@ export const COMPANIES = [
   rya
 ];
 
-const EXTENDED_FORCES_BY_COMPANY = {
-  [nvda.id]: nvdaExtended.extendedForces || {}
+const TECHNOLOGY_BY_COMPANY = {
+  [nvda.id]: nvdaTechnology.years || nvdaTechnology.extendedForces || {}
 };
 
 const END_USER_BY_COMPANY = {
@@ -24,18 +24,13 @@ export function getCompanyById(id) {
 
 export function getExtendedForcesForYear(companyId, year) {
   const yearKey = String(year);
-  const byYear = EXTENDED_FORCES_BY_COMPANY[companyId];
-  if (!byYear || !byYear[yearKey]) return null;
-
-  const { labor, ...restExtended } = byYear[yearKey];
+  const techEntry = TECHNOLOGY_BY_COMPANY[companyId]?.[yearKey];
   const endUserEntry = END_USER_BY_COMPANY[companyId]?.[yearKey];
 
-  if (endUserEntry) {
-    return {
-      ...restExtended,
-      endUser: endUserEntry
-    };
-  }
+  if (!techEntry && !endUserEntry) return null;
 
-  return restExtended;
+  return {
+    ...(techEntry ? { technology: techEntry } : {}),
+    ...(endUserEntry ? { endUser: endUserEntry } : {})
+  };
 }
