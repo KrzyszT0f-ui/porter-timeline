@@ -600,48 +600,44 @@ export default function App() {
             style={{ backgroundColor: 'var(--bg-card)', borderColor: 'var(--border-subtle)' }}
           >
             <div>
-              <div className="flex items-center justify-between gap-2 mb-1">
-                <h2 className="text-sm font-bold">
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <h2 className="text-sm font-bold whitespace-nowrap">
                   {isExtendedActive ? t.radarExtendedTitle : t.radarTitle} ({currentEntry.year})
                 </h2>
-                <div className="flex items-center gap-2">
-                  {hasExtendedForYear && (
-                    <div
-                      className="flex rounded-md p-0.5 border text-[11px]"
-                      style={{ backgroundColor: 'var(--bg-main)', borderColor: 'var(--border-subtle)' }}
+
+                {hasExtendedForYear && (
+                  <div
+                    className="flex shrink-0 rounded-md p-0.5 border text-[11px]"
+                    style={{ backgroundColor: 'var(--bg-main)', borderColor: 'var(--border-subtle)' }}
+                  >
+                    <button
+                      type="button"
+                      onClick={() => setForceMode('classic')}
+                      className="px-2.5 py-0.5 rounded font-semibold whitespace-nowrap cursor-pointer"
+                      style={{
+                        backgroundColor: !isExtendedActive ? 'var(--accent)' : 'transparent',
+                        color: !isExtendedActive ? 'var(--accent-contrast)' : 'var(--text-secondary)'
+                      }}
                     >
-                      <button
-                        type="button"
-                        onClick={() => setForceMode('classic')}
-                        className="px-2 py-0.5 rounded font-semibold cursor-pointer"
-                        style={{
-                          backgroundColor: !isExtendedActive ? 'var(--accent)' : 'transparent',
-                          color: !isExtendedActive ? 'var(--accent-contrast)' : 'var(--text-secondary)'
-                        }}
-                      >
-                        {t.modeClassic}
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => setForceMode('extended')}
-                        className="px-2 py-0.5 rounded font-semibold cursor-pointer"
-                        style={{
-                          backgroundColor: isExtendedActive ? 'var(--accent)' : 'transparent',
-                          color: isExtendedActive ? 'var(--accent-contrast)' : 'var(--text-secondary)'
-                        }}
-                      >
-                        {t.modeExtended}
-                      </button>
-                    </div>
-                  )}
-                  <span className="text-[11px]" style={{ color: 'var(--text-secondary)' }}>
-                    {t.radarScaleNote}
-                  </span>
-                </div>
+                      {t.modeClassic}
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setForceMode('extended')}
+                      className="px-2.5 py-0.5 rounded font-semibold whitespace-nowrap cursor-pointer"
+                      style={{
+                        backgroundColor: isExtendedActive ? 'var(--accent)' : 'transparent',
+                        color: isExtendedActive ? 'var(--accent-contrast)' : 'var(--text-secondary)'
+                      }}
+                    >
+                      {t.modeExtended}
+                    </button>
+                  </div>
+                )}
               </div>
 
-              <p className="text-xs mb-4" style={{ color: 'var(--text-secondary)' }}>
-                {t.radarInstruction}
+              <p className="text-xs mb-4 leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+                {t.radarInstruction} <span className="opacity-75">({t.radarScaleNote})</span>
               </p>
 
               <FiveForcesRadar
