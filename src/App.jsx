@@ -9,7 +9,10 @@ import {
   ChevronRight,
   Cpu,
   Radio,
-  Plane
+  Plane,
+  ShieldCheck,
+  ExternalLink,
+  Zap
 } from 'lucide-react';
 import { COMPANIES, getCompanyById, getExtendedForcesForYear } from './data/registry';
 import { translations, pickLang } from './i18n/translations';
@@ -17,6 +20,27 @@ import ChatWidget from './components/ChatWidget';
 
 const CLASSIC_FORCE_KEYS = ['rivalry', 'suppliers', 'buyers', 'substitutes', 'newEntrants'];
 const EXTENDED_FORCE_KEYS = ['complementors', 'regulation', 'endUser', 'disruption'];
+
+const IMPACT_META = {
+  helps: {
+    pl: 'Sprzyja spółce (helps)',
+    en: 'Helps company',
+    color: '#22c55e',
+    bg: 'rgba(34, 197, 94, 0.14)'
+  },
+  hurts: {
+    pl: 'Utrudnia / presja (hurts)',
+    en: 'Hurts / pressure',
+    color: '#ef4444',
+    bg: 'rgba(239, 68, 68, 0.14)'
+  },
+  mixed: {
+    pl: 'Wpływ mieszany (mixed)',
+    en: 'Mixed impact',
+    color: '#f59e0b',
+    bg: 'rgba(245, 158, 11, 0.14)'
+  }
+};
 
 function CompanyIcon({ companyId }) {
   if (companyId === 'spot') return <Radio className="w-5 h-5" />;
@@ -237,6 +261,143 @@ function RevenueChart({ timeline, activeIndex, onSelectIndex, isLog, accentColor
   );
 }
 
+function ForceAuditSection({ forceData, lang }) {
+  if (!forceData) return null;
+
+  const jumpText = pickLang(forceData.jumpJustification, lang);
+  const showJump =
+    Boolean(jumpText && jumpText.trim()) ||
+    (typeof forceData.yoyDelta === 'number' && Math.abs(forceData.yoyDelta) >= 2);
+
+  const audit = forceData.auditTrail;
+  const primaryUsers = pickLang(audit?.primaryEndUsers, lang);
+  const keyFact = pickLang(audit?.keyFact, lang);
+  const reasoning = pickLang(audit?.reasoning, lang);
+  const sources = Array.isArray(audit?.sources) ? audit.sources : [];
+
+  const hasAuditContent =
+    Boolean(primaryUsers && primaryUsers.trim()) ||
+    Boolean(keyFact && keyFact.trim()) ||
+    Boolean(reasoning && reasoning.trim()) ||
+    sources.length > 0;
+
+  if (!showJump && !hasAuditContent) return null;
+
+  return (
+    <div className="mt-4 pt-3 border-t space-y-3" style={{ borderColor: 'var(--border-subtle)' }}>
+      {showJump && (
+        <div
+          className="p-3 rounded-lg border text-xs"
+          style={{
+            backgroundColor: 'var(--bg-card-elevated)',
+            borderColor: 'var(--accent)'
+          }}
+        >
+          <div className="flex items-center gap-1.5 font-bold mb-1" style={{ color: 'var(--accent)' }}>
+            <Zap className="w-3.5 h-3.5" />
+            <span>
+              {lang === 'pl' ? 'Uzasadnienie skoku oceny' : 'Score Jump Justification'}
+              {typeof forceData.yoyDelta === 'number'
+                ? ` (${forceData.yoyDelta > 0 ? `+${forceData.yoyDelta}` : forceData.yoyDelta} r/r)`
+                : ''}
+            </span>
+          </div>
+          <p className="leading-relaxed" style={{ color: 'var(--text-primary)' }}>
+            {jumpText && jumpText.trim()
+              ? jumpText
+              : lang === 'pl'
+              ? 'Zmiana oceny o co najmniej 2 punkty w skali 1–5.'
+              : 'Score shift of at least 2 points on the 1–5 scale.'}
+          </p>
+        </div>
+      )}
+
+      {hasAuditContent && (
+        <div
+          className="p-3.5 rounded-lg border space-y-2.5 text-xs"
+          style={{
+            backgroundColor: 'var(--bg-card-elevated)',
+            borderColor: 'var(--border-subtle)'
+          }}
+        >
+          <div
+            className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider"
+            style={{ color: 'var(--text-secondary)' }}
+          >
+            <ShieldCheck className="w-3.5 h-3.5" style={{ color: 'var(--accent)' }} />
+            <span>{lang === 'pl' ? 'Ścieżka audytu i źródła (Audit Trail)' : 'Audit Trail & Sources'}</span>
+          </div>
+
+          {primaryUsers && primaryUsers.trim() && (
+            <div>
+              <span className="font-bold" style={{ color: 'var(--text-primary)' }}>
+                {lang === 'pl' ? 'Główni użytkownicy końcowi: ' : 'Primary end users: '}
+              </span>
+              <span style={{ color: 'var(--text-secondary)' }}>{primaryUsers}</span>
+            </div>
+          )}
+
+          {keyFact && keyFact.trim() && (
+            <div>
+              <span className="font-bold" style={{ color: 'var(--text-primary)' }}>
+                {lang === 'pl' ? 'Kluczowy fakt: ' : 'Key fact: '}
+              </span>
+              <span style={{ color: 'var(--text-secondary)' }}>{keyFact}</span>
+            </div>
+          )}
+
+          {reasoning && reasoning.trim() && (
+            <div>
+              <span className="font-bold" style={{ color: 'var(--text-primary)' }}>
+                {lang === 'pl' ? 'Tok wnioskowania: ' : 'Reasoning: '}
+              </span>
+              <span style={{ color: 'var(--text-secondary)' }}>{reasoning}</span>
+            </div>
+          )}
+
+          {sources.length > 0 && (
+            <div className="pt-2 border-t" style={{ borderColor: 'var(--border-subtle)' }}>
+              <div className="font-bold mb-1.5" style={{ color: 'var(--text-primary)' }}>
+                {lang === 'pl' ? 'Źródła:' : 'Sources:'}
+              </div>
+              <ul className="space-y-1.5">
+                {sources.map((src, idx) => {
+                  const title = src?.title || (lang === 'pl' ? 'Źródło bez tytułu' : 'Untitled source');
+                  const metaParts = [src?.publisher, src?.year].filter(Boolean).join(', ');
+                  const hasUrl = typeof src?.url === 'string' && src.url.trim().length > 0;
+
+                  return (
+                    <li key={idx} className="flex items-start justify-between gap-2">
+                      <div style={{ color: 'var(--text-secondary)' }}>
+                        <span className="font-medium" style={{ color: 'var(--text-primary)' }}>
+                          {title}
+                        </span>
+                        {metaParts && <span> ({metaParts})</span>}
+                      </div>
+                      {hasUrl && (
+                        <a
+                          href={src.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 shrink-0 font-semibold hover:underline"
+                          style={{ color: 'var(--accent)' }}
+                        >
+                          <span>{lang === 'pl' ? 'Źródło' : 'Link'}</span>
+                          <ExternalLink className="w-3 h-3" />
+                        </a>
+                      )}
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}
+
 export default function App() {
   const [lang, setLang] = useState(() => localStorage.getItem('porter_lang') || 'pl');
   const [companyId, setCompanyId] = useState(COMPANIES[0].id);
@@ -333,6 +494,7 @@ export default function App() {
 
   const activeForceKeySafe = activeForceKeys.includes(selectedForce) ? selectedForce : 'rivalry';
   const activeForceData = mergedCurrentForces?.[activeForceKeySafe] || mergedCurrentForces?.rivalry;
+  const impactMeta = activeForceData?.impactDirection ? IMPACT_META[activeForceData.impactDirection] : null;
 
   const toggleCompare = () => {
     if (compareIndex !== null) {
@@ -705,25 +867,42 @@ export default function App() {
                     {t.forceFullNames[activeForceKeySafe]} — {currentEntry.year}
                   </h3>
                 </div>
-                <span
-                  className="px-2.5 py-0.5 rounded text-xs font-bold border"
-                  style={{
-                    backgroundColor: 'var(--accent-soft)',
-                    borderColor: 'var(--accent)',
-                    color: 'var(--accent)'
-                  }}
-                >
-                  {activeForceData?.score || 1}/5 • {t.levels[activeForceData?.score || 1]}
-                </span>
+
+                <div className="flex flex-wrap items-center gap-2">
+                  {impactMeta && (
+                    <span
+                      className="px-2.5 py-0.5 rounded text-xs font-bold border"
+                      style={{
+                        backgroundColor: impactMeta.bg,
+                        borderColor: impactMeta.color,
+                        color: impactMeta.color
+                      }}
+                    >
+                      {lang === 'pl' ? impactMeta.pl : impactMeta.en}
+                    </span>
+                  )}
+                  <span
+                    className="px-2.5 py-0.5 rounded text-xs font-bold border"
+                    style={{
+                      backgroundColor: 'var(--accent-soft)',
+                      borderColor: 'var(--accent)',
+                      color: 'var(--accent)'
+                    }}
+                  >
+                    {activeForceData?.score || 1}/5 • {t.levels[activeForceData?.score || 1]}
+                  </span>
+                </div>
               </div>
 
               <p className="text-sm leading-relaxed mb-4" style={{ color: 'var(--text-primary)' }}>
                 {pickLang(activeForceData?.rationale, lang)}
               </p>
 
+              <ForceAuditSection forceData={activeForceData} lang={lang} />
+
               {compareEntry && mergedCompareForces?.[activeForceKeySafe] && (
                 <div
-                  className="p-3 rounded-lg border mb-4 text-xs"
+                  className="p-3 rounded-lg border mt-4 mb-4 text-xs"
                   style={{ backgroundColor: 'var(--bg-card-elevated)', borderColor: 'var(--compare-accent)' }}
                 >
                   <div className="font-bold mb-1" style={{ color: 'var(--compare-accent)' }}>
@@ -736,7 +915,7 @@ export default function App() {
                 </div>
               )}
 
-              <div className="pt-3 border-t" style={{ borderColor: 'var(--border-subtle)' }}>
+              <div className="mt-4 pt-3 border-t" style={{ borderColor: 'var(--border-subtle)' }}>
                 <div
                   className="text-[11px] font-bold uppercase tracking-wider mb-3"
                   style={{ color: 'var(--text-secondary)' }}
