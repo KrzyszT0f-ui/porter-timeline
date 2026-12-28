@@ -1,0 +1,1256 @@
+{
+  "companyId": "nvda",
+  "ticker": "NVDA",
+  "dimension": "newEntrants",
+  "scaleNote": {
+    "pl": "Skala 1-5: 1 = bardzo niskie zagrożenie nowych wejść, 5 = bardzo wysokie zagrożenie nowych wejść",
+    "en": "Scale 1-5: 1 = very low threat of new entrants, 5 = very high threat of new entrants"
+  },
+  "years": {
+    "1995": {
+      "score": 4,
+      "impactDirection": "hurts",
+      "yoyDelta": null,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W 1995 r. model projektowania bez własnych fabryk (fabless) przy otwartych standardach PC oraz wczesnym etapie akceleracji 3D wiązał się z niskimi barierami wejścia dla nowych projektantów układów. Przy 1,182 mln USD przychodów i stracie netto 6,377 mln USD NVIDIA nie miała jeszcze bariery skali.",
+        "en": "In 1995, a fabless design model around open PC standards and early 3D acceleration meant relatively low entry barriers for new chip designers. On $1.182M revenue and a -$6.377M net loss, NVIDIA lacked a scale moat."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Przychody 1,182 mln USD i strata netto 6,377 mln USD w 1995 r. we wczesnej fazie 3D z zewnętrznym wytwarzaniem (SGS-Thomson).",
+          "en": "1995 revenue of $1.182M and net loss of -$6.377M in early 3D with external manufacturing (SGS-Thomson)."
+        },
+        "reasoning": {
+          "pl": "Wczesny etap rynku 3D i brak bariery skali (1,182 mln USD sprzedaży) oznaczały wysoką podatność na nowe wejścia (4/5) i niekorzystny wpływ.",
+          "en": "Early 3D market stage and lack of scale ($1.182M sales) meant high exposure to new entrants (4/5) with an adverse impact."
+        },
+        "sources": [
+          {
+            "title": "NV1 - Wikipedia",
+            "publisher": "Wikipedia",
+            "year": "1995",
+            "url": "https://en.wikipedia.org/wiki/NV1",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "NVIDIA CORP — Form S-1",
+            "publisher": "SEC / CloudFront",
+            "year": "1998",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/2e8d23eb-0190-4ba7-8355-9970e1a2d36e.pdf",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "1996": {
+      "score": 4,
+      "impactDirection": "hurts",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W 1996 r. przychody wyniosły 3,912 mln USD przy stracie netto 3,077 mln USD, a wycofanie NV1 i anulowanie NV2 pokazały, że sama wczesna obecność nie chroni przed zmianami na rynku. Wczesny rynek 3D pozostawał otwarty na nowe podejścia projektowe.",
+        "en": "In 1996, revenue reached $3.912M against a -$3.077M net loss, while retiring NV1 and canceling NV2 showed early presence alone did not protect against market shifts. Early 3D remained open to new design approaches."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Przychody 3,912 mln USD i strata netto 3,077 mln USD w 1996 r., wycofanie NV1 oraz anulowanie projektu NV2.",
+          "en": "1996 revenue of $3.912M and net loss of -$3.077M, NV1 retirement, and NV2 cancellation."
+        },
+        "reasoning": {
+          "pl": "Niewielka skala sprzedaży i rezygnacja z NV1/NV2 utrzymywały wysoką ocenę podatności na nowe wejścia 4/5 z niekorzystnym wpływem.",
+          "en": "Small sales scale and retiring/canceling NV1/NV2 kept new-entrant exposure high at 4/5 with an adverse impact."
+        },
+        "sources": [
+          {
+            "title": "NV1 - Wikipedia",
+            "publisher": "Wikipedia",
+            "year": "1995",
+            "url": "https://en.wikipedia.org/wiki/NV1",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "NVIDIA CORP — Form S-1",
+            "publisher": "SEC / CloudFront",
+            "year": "1998",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/2e8d23eb-0190-4ba7-8355-9970e1a2d36e.pdf",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "NVIDIA emulation journey, part 1: RIVA 128 / NV3",
+            "publisher": "86Box",
+            "year": "2025",
+            "url": "https://86box.net/2025/02/25/riva128-part-1.html",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    },
+    "1997": {
+      "score": 4,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W 1997 r. przychody skoczyły do 29,071 mln USD dzięki RIVA 128 pod Direct3D, ale rynek akceleratorów 3D szybko rósł i przyciągał konkurentów oraz nowe konstrukcje. Rosnąca skala pomagała, lecz bariery wejścia w segmencie 3D nadal nie były zamknięte.",
+        "en": "In 1997, revenue jumped to $29.071M on Direct3D-focused RIVA 128, yet the fast-growing 3D accelerator market attracted competitors and new designs. Growing scale helped, though 3D entry barriers were not yet locked in."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Wzrost przychodów w 1997 r. do 29,071 mln USD dzięki RIVA 128 na szybko rosnącym rynku akceleratorów 3D.",
+          "en": "1997 revenue surging to $29.071M on RIVA 128 in a fast-growing 3D accelerator market."
+        },
+        "reasoning": {
+          "pl": "Szybki wzrost przychodów wspierał spółkę, ale atrakcyjność rosnącego rynku 3D utrzymywała ocenę 4/5 i mieszany wpływ.",
+          "en": "Rapid revenue growth supported NVIDIA, while 3D market growth kept new-entrant pressure at 4/5 with a mixed impact."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA CORP — Form S-1",
+            "publisher": "SEC / CloudFront",
+            "year": "1998",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/2e8d23eb-0190-4ba7-8355-9970e1a2d36e.pdf",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "NVIDIA CORP — Form S-1",
+            "publisher": "SEC / CloudFront",
+            "year": "1998",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/e198721c-58f6-4772-8633-cb95ca474654.pdf",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "NVIDIA emulation journey, part 1: RIVA 128 / NV3",
+            "publisher": "86Box",
+            "year": "2025",
+            "url": "https://86box.net/2025/02/25/riva128-part-1.html",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    },
+    "1998": {
+      "score": 4,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W 1998 r. nowe układy RIVA 128ZX i RIVA TNT oraz przejście na AGP 2x wspierały rozwój, ale niskie uzyski wafli w TSMC i ostra konkurencja na rynku 3D pokazywały brak trwałej przewagi podażowej. Nowe konstrukcje mogły konkurować o miejsce u klientów.",
+        "en": "In 1998, RIVA 128ZX and RIVA TNT plus the move to AGP 2x supported progress, yet low TSMC wafer yields and fierce 3D competition showed no lasting supply moat. New designs could still vie for customer slots."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Premiery RIVA 128ZX i RIVA TNT oraz AGP 2x w 1998 r. przy niskich uzyskach w TSMC i konkurencji na rynku 3D.",
+          "en": "1998 RIVA 128ZX and RIVA TNT launches plus AGP 2x amid low TSMC yields and 3D market competition."
+        },
+        "reasoning": {
+          "pl": "Ograniczenia podaży w TSMC i konkurencja w grafice 3D utrzymywały ocenę 4/5 i mieszany bilans.",
+          "en": "TSMC supply constraints and 3D graphics competition kept the rating at 4/5 with a mixed balance."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA CORP — Form S-1",
+            "publisher": "SEC / CloudFront",
+            "year": "1998",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/2e8d23eb-0190-4ba7-8355-9970e1a2d36e.pdf",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "NVIDIA CORP — Form S-1",
+            "publisher": "SEC / CloudFront",
+            "year": "1998",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/e198721c-58f6-4772-8633-cb95ca474654.pdf",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "1999": {
+      "score": 3,
+      "impactDirection": "helps",
+      "yoyDelta": -1,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Wprowadzenie GeForce 256 (pierwszego GPU) w 1999 r. oraz wejście na Nasdaq zbudowały wyraźny punkt odniesienia w nowej kategorii sprzętowej. Jednocześnie w segmencie graficznym pojawiał się sojusz STMicroelectronics i VideoLogic.",
+        "en": "Launching GeForce 256 (the first GPU) in 1999 and listing on Nasdaq built a clear benchmark in a new hardware category. At the same time, the STMicroelectronics–VideoLogic alliance emerged in graphics."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Wprowadzenie GeForce 256 (pierwszego GPU) w 1999 r., wejście na Nasdaq oraz sojusz STMicroelectronics i VideoLogic.",
+          "en": "1999 GeForce 256 launch (first GPU), Nasdaq listing, and STMicroelectronics–VideoLogic alliance."
+        },
+        "reasoning": {
+          "pl": "Zdefiniowanie kategorii GPU przez GeForce 256 i wejście na Nasdaq obniżyły ocenę do 3/5 z korzystnym kierunkiem.",
+          "en": "Defining the GPU category with GeForce 256 and listing on Nasdaq lowered the score to 3/5 with a helpful direction."
+        },
+        "sources": [
+          {
+            "title": "Form 10-K (FY2022)",
+            "publisher": "SEC EDGAR",
+            "year": "2022",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000036/nvda-20220130.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "Famous Graphics Chips—1999 Imagination Technologies Kyro",
+            "publisher": "IEEE Computer Society",
+            "year": "1999",
+            "url": "https://www.computer.org/publications/tech-news/chasing-pixels/1999-imagination-technologies-kyro",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    },
+    "2000": {
+      "score": 3,
+      "impactDirection": "helps",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Skorygowane przychody pro forma w FY2000 osiągnęły 374,505 mln USD po wdrożeniu GeForce 256, wzmacniając pozycję w kategorii GPU. Alternatywne projekty odlewnicze konkurencji utrzymywały jednak umiarkowaną presję nowych rozwiązań.",
+        "en": "FY2000 adjusted pro forma revenue reached $374.505M after GeForce 256, strengthening standing in the GPU category. Rival foundry designs still kept pressure from new solutions moderate."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Skorygowane przychody pro forma w FY2000 na poziomie 374,505 mln USD po GeForce 256 oraz alternatywne projekty odlewnicze konkurencji.",
+          "en": "FY2000 adjusted pro forma revenue of $374.505M after GeForce 256 alongside rival foundry designs."
+        },
+        "reasoning": {
+          "pl": "Wzrost skali po GeForce 256 wspierał pozycję spółki przy umiarkowanej ocenie 3/5 i korzystnym kierunku.",
+          "en": "Post-GeForce 256 scale growth supported NVIDIA at a moderate 3/5 rating and helpful direction."
+        },
+        "sources": [
+          {
+            "title": "Form 10-K (FY2002)",
+            "publisher": "SEC EDGAR",
+            "year": "2002",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287002002262/d10k.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "Famous Graphics Chips—1999 Imagination Technologies Kyro",
+            "publisher": "IEEE Computer Society",
+            "year": "1999",
+            "url": "https://www.computer.org/publications/tech-news/chasing-pixels/1999-imagination-technologies-kyro",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    },
+    "2001": {
+      "score": 2,
+      "impactDirection": "helps",
+      "yoyDelta": -1,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Przychody pro forma w FY2001 wzrosły do 735,264 mln USD, a umowa przejęcia aktywów i patentów 3dfx (15.12.2000) poszerzyła zasób patentowy i wyeliminowała konkurenta w 3D. Rosnąca skala utrudniała nowe wejścia w tym segmencie.",
+        "en": "FY2001 pro forma revenue rose to $735.264M, and the 3dfx asset and patent purchase agreement (Dec 15, 2000) expanded patent coverage and removed a 3D rival. Growing scale raised hurdles for new entrants there."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Przychody pro forma w FY2001 na poziomie 735,264 mln USD oraz umowa zakupu aktywów i patentów 3dfx z 15.12.2000 r.",
+          "en": "FY2001 pro forma revenue of $735.264M and Dec 15, 2000 3dfx asset and patent purchase deal."
+        },
+        "reasoning": {
+          "pl": "Większa skala sprzedaży i przejęcie aktywów/patentów 3dfx obniżyły ocenę podatności na nowe wejścia do 2/5 z korzystnym wpływem.",
+          "en": "Larger revenue scale and 3dfx assets/patents lowered new-entrant exposure to 2/5 with a helpful impact."
+        },
+        "sources": [
+          {
+            "title": "Form 10-K (FY2002)",
+            "publisher": "SEC EDGAR",
+            "year": "2002",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287002002262/d10k.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "2011 Annual Report",
+            "publisher": "NVIDIA Investor Relations",
+            "year": "2011",
+            "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2011/ar/2011-annual-report-insert-web-ir-update-r3.pdf",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2002": {
+      "score": 2,
+      "impactDirection": "helps",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Skorygowane przychody w FY2002 osiągnęły 1,369 mld USD, a rozwój programowalnych GPU wspierany przez bazę twórców oprogramowania podnosił barierę wejścia dla nowych podmiotów. Skala inwestycji badawczych sprzyjała utrzymaniu przewagi.",
+        "en": "FY2002 adjusted revenue reached $1.369B, while programmable GPUs backed by a software developer base raised entry hurdles for newcomers. R&D scale helped sustain leadership."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Skorygowane przychody w FY2002 na poziomie 1,369 mld USD oraz rozwój programowalnych GPU dla twórców oprogramowania.",
+          "en": "FY2002 adjusted revenue of $1.369B and programmable GPUs for software developers."
+        },
+        "reasoning": {
+          "pl": "Skala 1,369 mld USD i rozwój programowalnych GPU utrzymywały niską ocenę 2/5 i korzystny kierunek.",
+          "en": "$1.369B scale and programmable GPU progress kept the score low at 2/5 with a helpful direction."
+        },
+        "sources": [
+          {
+            "title": "Form 10-K (FY2002)",
+            "publisher": "SEC EDGAR",
+            "year": "2002",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287002002262/d10k.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "2011 Annual Report",
+            "publisher": "NVIDIA Investor Relations",
+            "year": "2011",
+            "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2011/ar/2011-annual-report-insert-web-ir-update-r3.pdf",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2003": {
+      "score": 2,
+      "impactDirection": "helps",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Rozszerzenie zastosowań programowalnych GPU na produkcję filmową, obrazowanie medyczne 3D i motoryzację oraz rozwój chipsetów nForce wzmacniały barierę wejścia opartą na doświadczeniu i skali w FY2003.",
+        "en": "Expanding programmable GPU uses into moviemaking, 3D medical imaging, and automotive alongside nForce chipsets strengthened scale- and experience-based entry barriers in FY2003."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Zastosowania programowalnych GPU w filmie, obrazowaniu medycznym 3D i motoryzacji oraz chipsety nForce w FY2003.",
+          "en": "Programmable GPU uses in film, 3D medical imaging, and automotive plus nForce chipsets in FY2003."
+        },
+        "reasoning": {
+          "pl": "Szerokie zastosowania GPU i linia nForce utrzymywały niską podatność na nowe wejścia (2/5) z korzystnym wpływem.",
+          "en": "Broad GPU applications and nForce kept new-entrant exposure low (2/5) with a helpful impact."
+        },
+        "sources": [
+          {
+            "title": "Annual Report on Form 10-K (FY2004)",
+            "publisher": "SEC EDGAR",
+            "year": "2004",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104596903001196/d10k.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "2011 Annual Report",
+            "publisher": "NVIDIA Investor Relations",
+            "year": "2011",
+            "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2011/ar/2011-annual-report-insert-web-ir-update-r3.pdf",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2004": {
+      "score": 2,
+      "impactDirection": "helps",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W FY2004 rozwój chipsetów nForce3 dla 64-bitowych platform AMD oraz stabilizacja kontraktu Xbox wspierały pozycję rynkową. Złożoność projektowania układów dla nowych architektur podnosiła barierę dla nowych graczy.",
+        "en": "In FY2004, nForce3 chipset progress for 64-bit AMD platforms and Xbox contract stabilization supported market standing. Chip design complexity for new architectures raised hurdles for newcomers."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Rozwój chipsetów nForce3 dla 64-bitowych platform AMD oraz rozwój linii GPU w FY2004.",
+          "en": "nForce3 chipset progress for 64-bit AMD platforms alongside GPU lineup growth in FY2004."
+        },
+        "reasoning": {
+          "pl": "Złożoność układów dla architektur 64-bitowych i GPU wspierała niską ocenę 2/5 z korzystnym kierunkiem.",
+          "en": "64-bit and GPU chip complexity supported a low 2/5 score with a helpful direction."
+        },
+        "sources": [
+          {
+            "title": "Annual Report on Form 10-K (FY2004)",
+            "publisher": "SEC EDGAR",
+            "year": "2004",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104596903001196/d10k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2005": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 1,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Przejście na PCI Express oraz opóźnienie i wycofanie chipsetu przez Intela w Q2 FY2005 pokazały, że zmiany standardów magistrali mogą zaburzać harmonogramy. Jednocześnie wejście w układy bezprzewodowe (MediaQ) otwierało nowe obszary konkurencyjne.",
+        "en": "Moving to PCI Express and Intel delaying/pulling a chipset in Q2 FY2005 showed bus-standard shifts can disrupt schedules. Meanwhile, entering wireless chips (MediaQ) opened new competitive arenas."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Przejście na PCI Express, opóźnienie/wycofanie chipsetu Intela w Q2 FY2005 oraz wejście w układy bezprzewodowe (MediaQ) w FY2005.",
+          "en": "PCI Express transition, Intel Q2 FY2005 chipset delay/pull, and wireless chip entry (MediaQ) in FY2005."
+        },
+        "reasoning": {
+          "pl": "Zmiany standardów magistrali i wejście w nowe kategorie układów podniosły ocenę do 3/5 z mieszanym bilansem.",
+          "en": "Bus-standard shifts and entering new chip categories lifted the score to 3/5 with a mixed balance."
+        },
+        "sources": [
+          {
+            "title": "Annual Report on Form 10-K (FY2005)",
+            "publisher": "SEC EDGAR",
+            "year": "2005",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581005000008/annualreport.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2006": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W FY2006 przychody osiągnęły 2,38 mld USD (GPU 1,66 mld USD, MCP 352,3 mln USD), a przejęcie ULi w lutym 2006 r. uzupełniło ofertę chipsetową przy pracach dla Sony Computer Entertainment. Utrzymywanie wielu linii produktowych wymagało stałych inwestycji.",
+        "en": "In FY2006, revenue reached $2.38B (GPU $1.66B, MCP $352.3M), and acquiring ULi in February 2006 added chipset breadth alongside Sony Computer Entertainment work. Sustaining multiple product lines required steady investment."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Przychody FY2006 2,38 mld USD (GPU 1,66 mld USD, MCP 352,3 mln USD), przejęcie ULi (II 2006 r.) oraz prace dla Sony Computer Entertainment.",
+          "en": "FY2006 revenue of $2.38B (GPU $1.66B, MCP $352.3M), ULi deal (Feb 2006), and Sony Computer Entertainment work."
+        },
+        "reasoning": {
+          "pl": "Skala 2,38 mld USD i przejęcie ULi równoważyły wymogi inwestycyjne wielu linii, utrzymując ocenę 3/5.",
+          "en": "$2.38B scale and acquiring ULi balanced multi-line investment needs, keeping the score at 3/5."
+        },
+        "sources": [
+          {
+            "title": "Fiscal 2007 Annual Report on Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2007",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581007000008/fy2007annualreportonform10-k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2007": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Przejęcie ATI przez AMD połączyło procesory x86 i grafikę u jednego rywala, zmieniając układ sił na rynku platform. NVIDIA odpowiadała GeForce 8, uruchomieniem CUDA w 2006 r. oraz wzrostem przychodów o 29,2% do 3,07 mld USD.",
+        "en": "AMD's acquisition of ATI combined x86 CPUs and graphics under one rival, shifting platform dynamics. NVIDIA countered with GeForce 8, launching CUDA in 2006, and growing revenue 29.2% to $3.07B."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Fuzja AMD i ATI, premiera GeForce 8, uruchomienie CUDA w 2006 r. oraz wzrost przychodów FY2007 o 29,2% do 3,07 mld USD.",
+          "en": "AMD-ATI merger, GeForce 8 launch, 2006 CUDA rollout, and 29.2% FY2007 revenue growth to $3.07B."
+        },
+        "reasoning": {
+          "pl": "Połączenie CPU i GPU u AMD/ATI oraz rozwój CUDA utrzymywały umiarkowaną ocenę 3/5 i mieszany wpływ.",
+          "en": "Combining CPUs and GPUs at AMD/ATI alongside CUDA growth kept the score moderate at 3/5 with a mixed impact."
+        },
+        "sources": [
+          {
+            "title": "Fiscal 2007 Annual Report on Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2007",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581007000008/fy2007annualreportonform10-k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2008": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Rekordowe 4,098 mld USD przychodów w FY2008 oraz wejście w mobilny SoC APX 2500 (premiera w lutym 2008 r.) wspierały skalę działania. Konkurencja rozwiązań zintegrowanych i wymogi nowych węzłów produkcyjnych utrzymywały ocenę 3/5.",
+        "en": "Record $4.098B FY2008 revenue and entering mobile SoCs with APX 2500 (launched Feb 2008) supported operating scale. Integrated-solution competition and new process node demands kept the score at 3/5."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Rekordowe przychody FY2008 4,098 mld USD, wejście w mobilne SoC (APX 2500 w II 2008 r.) oraz konkurencja zintegrowanych rozwiązań.",
+          "en": "Record $4.098B FY2008 revenue, mobile SoC entry (APX 2500 in Feb 2008), and integrated-solution competition."
+        },
+        "reasoning": {
+          "pl": "Skala sprzedaży wspierała spółkę, podczas gdy rywalizacja zintegrowanych platform utrzymywała umiarkowany bilans 3/5.",
+          "en": "Sales scale supported NVIDIA, while integrated-platform rivalry kept a moderate 3/5 balance."
+        },
+        "sources": [
+          {
+            "title": "FY2008 Annual Report on Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2008",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581008000011/fy2008annualreportonform10k.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "FY2010 Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2010",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581010000006/fy2010form10k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2009": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Spadek przychodów w FY2009 do 3,425 mld USD (marża brutto 34,3%) oraz wada materiałowa w układach notebookowych osłabiły bieżącą dynamikę. Spółka rozwijała równolegle programowalność GeForce i układy APX 2500, utrzymując ocenę 3/5.",
+        "en": "FY2009 revenue falling to $3.425B (34.3% gross margin) and notebook chip material defects weakened near-term momentum. NVIDIA still advanced GeForce programmability and APX 2500 chips, keeping a 3/5 score."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Spadek przychodów FY2009 do 3,425 mld USD, marża brutto 34,3%, wada w układach notebookowych oraz rozwój APX 2500 i programowalności GeForce.",
+          "en": "FY2009 revenue drop to $3.425B, 34.3% gross margin, notebook chip defects, and APX 2500 plus GeForce programmability work."
+        },
+        "reasoning": {
+          "pl": "Słabsza sprzedaż i problemy w notebookach równoważyły prace nad programowalnością i SoC, utrzymując ocenę 3/5.",
+          "en": "Softer sales and notebook issues balanced programmability and SoC work, keeping the rating at 3/5."
+        },
+        "sources": [
+          {
+            "title": "FY2008 Annual Report on Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2008",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581008000011/fy2008annualreportonform10k.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "FY2010 Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2010",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581010000006/fy2010form10k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2010": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W FY2010 przychody wyniosły 3,326 mld USD przy ograniczeniach podaży 40 nm i blokadzie chipsetów DMI, ale architektura CUDA „Fermi”, Parallel Nsight oraz układy Tegra budowały barierę opartą na oprogramowaniu i obliczeniach równoległych.",
+        "en": "In FY2010, revenue was $3.326B amid 40 nm supply constraints and DMI chipset limits, while 'Fermi' CUDA, Parallel Nsight, and Tegra built a software and parallel-compute moat."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Przychody FY2010 3,326 mld USD, ograniczenia podaży 40 nm i blokada DMI oraz premiera CUDA „Fermi”, Parallel Nsight i rozwój Tegra.",
+          "en": "FY2010 revenue of $3.326B, 40 nm limits and DMI block, and 'Fermi' CUDA, Parallel Nsight, and Tegra progress."
+        },
+        "reasoning": {
+          "pl": "Ograniczenia podaży 40 nm równoważyły rozwój „Fermi” i Tegra, utrzymując umiarkowaną ocenę 3/5 i mieszany wpływ.",
+          "en": "40 nm supply constraints balanced 'Fermi' and Tegra progress, keeping a moderate 3/5 score and mixed impact."
+        },
+        "sources": [
+          {
+            "title": "FY2010 Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2010",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581010000006/fy2010form10k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2011": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W FY2011 przychody wyniosły 3,54 mld USD, a nakłady R&D na poziomie 848,83 mln USD (~24,0% przychodów) wspierały rozwój architektur GPU i oprogramowania CUDA. Dostępne źródła dla tego roku nie opisują szczegółów o nowych wejściach na rynek akceleratorów.",
+        "en": "In FY2011, revenue was $3.54B and R&D spending of $848.83M (~24.0% of revenue) supported GPU architectures and CUDA software. Available sources for this year do not detail new accelerator market entrants."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Przychody FY2011 na poziomie 3,54 mld USD oraz nakłady R&D 848,83 mln USD (~24,0% przychodów).",
+          "en": "FY2011 revenue of $3.54B and R&D spending of $848.83M (~24.0% of revenue)."
+        },
+        "reasoning": {
+          "pl": "Wysokie nakłady R&D (~24%) wspierały rozwój ekosystemu GPU przy umiarkowanej ocenie 3/5.",
+          "en": "High R&D (~24%) supported GPU ecosystem progress at a moderate 3/5 score."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA Annual Revenue History",
+            "publisher": "Tally",
+            "year": "2026",
+            "url": "https://tallycatalog.com/c/nvidia/annual-revenue",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    },
+    "2012": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Wzrost przychodów o 13,0% do 4,00 mld USD w FY2012 przy nakładach R&D 1 002,61 mln USD (~25,1% sprzedaży) potwierdzał skalę inwestycji w platformę GPU. W dostępnych źródłach dla samego FY2012 brak szczegółów o nowych wejściach rywali.",
+        "en": "Revenue rising 13.0% to $4.00B in FY2012 on R&D spending of $1,002.61M (~25.1% of sales) confirmed GPU platform investment scale. Sources for FY2012 itself lack details on new rival entrants."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Wzrost przychodów FY2012 o 13,0% do 4,00 mld USD przy wydatkach R&D 1 002,61 mln USD (~25,1% sprzedaży).",
+          "en": "FY2012 revenue up 13.0% to $4.00B on R&D spending of $1,002.61M (~25.1% of sales)."
+        },
+        "reasoning": {
+          "pl": "Inwestycje R&D powyżej 1 mld USD wspierały barierę technologiczną przy umiarkowanej ocenie 3/5.",
+          "en": "R&D above $1B supported technical barriers at a moderate 3/5 rating."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA Annual Revenue History",
+            "publisher": "Tally",
+            "year": "2026",
+            "url": "https://tallycatalog.com/c/nvidia/annual-revenue",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "NVIDIA Reports Financial Results for Annual and Fourth Quarter FY2012",
+            "publisher": "NVIDIA Newsroom",
+            "year": "2012",
+            "url": "https://nvidianews.nvidia.com/news/nvidia-reports-financial-results-for-annual-and-fourth-quarter-fiscal-2012",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2013": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Przychody w FY2013 wzrosły o 7,0% do 4,28 mld USD, a nakłady R&D zwiększyły się o 14,4% r/r do 1 147,30 mln USD. Zgromadzone materiały nie zawierają szczegółowych danych o nowych wejściach na rynek w tym roku.",
+        "en": "FY2013 revenue rose 7.0% to $4.28B, while R&D spending grew 14.4% YoY to $1,147.30M. Collected materials do not detail new market entrants in this year."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Wzrost przychodów FY2013 o 7,0% do 4,28 mld USD przy wzroście R&D o 14,4% r/r do 1 147,30 mln USD.",
+          "en": "FY2013 revenue up 7.0% to $4.28B with R&D rising 14.4% YoY to $1,147.30M."
+        },
+        "reasoning": {
+          "pl": "Rosnące nakłady R&D i sprzedaż 4,28 mld USD utrzymywały umiarkowaną ocenę 3/5.",
+          "en": "Rising R&D and $4.28B sales kept the rating moderate at 3/5."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA Annual Revenue History",
+            "publisher": "Tally",
+            "year": "2026",
+            "url": "https://tallycatalog.com/c/nvidia/annual-revenue",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "NVDA 2014 Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2014",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581014000030/nvda-2014x10k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2014": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W FY2014 przychody spadły o 3,5% do 4,13 mld USD, podczas gdy wydatki R&D wzrosły do 1 335,80 mln USD (32,3% przychodów netto). Dostępne źródła nie podają szczegółów o nowych wejściach na rynek w FY2014.",
+        "en": "In FY2014, revenue fell 3.5% to $4.13B while R&D rose to $1,335.80M (32.3% of net revenue). Available sources do not detail new market entrants in FY2014."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Spadek przychodów FY2014 o 3,5% do 4,13 mld USD przy wydatkach R&D 1 335,80 mln USD (32,3% przychodów netto).",
+          "en": "FY2014 revenue down 3.5% to $4.13B on R&D spending of $1,335.80M (32.3% of net revenue)."
+        },
+        "reasoning": {
+          "pl": "Wysoka intensywność R&D (32,3%) przy niższej sprzedaży utrzymywała umiarkowaną ocenę 3/5 i mieszany bilans.",
+          "en": "High R&D intensity (32.3%) amid softer sales kept the score moderate at 3/5 with a mixed balance."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA Annual Revenue History",
+            "publisher": "Tally",
+            "year": "2026",
+            "url": "https://tallycatalog.com/c/nvidia/annual-revenue",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "NVDA 2014 Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2014",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581014000030/nvda-2014x10k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2015": {
+      "score": 3,
+      "impactDirection": "helps",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Wzrost przychodów w FY2015 o 13,3% do 4,68 mld USD przy niemal płaskich nakładach R&D (1,36 mld USD, 29,0% przychodów netto) poprawił dźwignię rozwojową. Zgromadzone źródła nie precyzują szczegółów o nowych wejściach w tym roku.",
+        "en": "FY2015 revenue rising 13.3% to $4.68B on nearly flat R&D ($1.36B, 29.0% of net revenue) improved development leverage. Collected sources do not specify new entrants in this year."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Wzrost przychodów FY2015 o 13,3% do 4,68 mld USD przy R&D 1,36 mld USD (29,0% przychodów netto).",
+          "en": "FY2015 revenue up 13.3% to $4.68B on $1.36B R&D (29.0% of net revenue)."
+        },
+        "reasoning": {
+          "pl": "Lepsza dynamika sprzedaży przy ustabilizowanym R&D wspierała pozycję spółki przy umiarkowanej ocenie 3/5 i korzystnym kierunku.",
+          "en": "Stronger sales momentum against stabilized R&D supported NVIDIA at a moderate 3/5 rating and helpful direction."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA Annual Revenue History",
+            "publisher": "Tally",
+            "year": "2026",
+            "url": "https://tallycatalog.com/c/nvidia/annual-revenue",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "NVDA 2015 Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2015",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2016": {
+      "score": 2,
+      "impactDirection": "helps",
+      "yoyDelta": -1,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W FY2016 NVIDIA osiągnęła rekordowe 5,01 mld USD przychodu (+7% r/r) przy rosnącym zaangażowaniu klientów w uczenie głębokie w centrach danych i motoryzacji. Ekosystem GPU pod uczenie głębokie podnosił barierę wejścia dla nowych graczy.",
+        "en": "In FY2016, NVIDIA reached record revenue of $5.01B (+7% YoY) as customers increasingly adopted deep learning in data center and automotive. A deep-learning GPU ecosystem raised entry barriers for newcomers."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Rekordowe przychody FY2016 5,01 mld USD (+7% r/r) oraz rosnące zaangażowanie klientów w deep learning w Datacenter i Automotive.",
+          "en": "Record FY2016 revenue of $5.01B (+7% YoY) and rising customer deep learning adoption in Datacenter and Automotive."
+        },
+        "reasoning": {
+          "pl": "Adopcja deep learning i rekordowa sprzedaż wzmacniały barierę wejścia, obniżając ocenę do 2/5 z korzystnym wpływem.",
+          "en": "Deep learning adoption and record sales strengthened entry barriers, lowering the score to 2/5 with a helpful impact."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA Annual Revenue History",
+            "publisher": "Tally",
+            "year": "2026",
+            "url": "https://tallycatalog.com/c/nvidia/annual-revenue",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "NVIDIA Announces Financial Results for Q4 and FY2016",
+            "publisher": "NVIDIA Newsroom",
+            "year": "2016",
+            "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-the-fourth-quarter-and-fiscal-2016",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2017": {
+      "score": 2,
+      "impactDirection": "helps",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Wzrost przychodów w FY2017 o 37,9% do 6,91 mld USD przy wzroście kosztów operacyjnych o zaledwie 10,0% (do 2,13 mld USD) i ROIC 21,8% potwierdzał skalę przewagi. Dostępne materiały za FY2017 nie wykazują istotnych nowych wejść zagrażających pozycji spółki.",
+        "en": "FY2017 revenue up 37.9% to $6.91B against just 10.0% operating expense growth (to $2.13B) and 21.8% ROIC confirmed scale advantages. Available FY2017 materials show no major new entrants threatening NVIDIA's position."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Wzrost przychodów FY2017 o 37,9% do 6,91 mld USD, ROIC 21,8% oraz wzrost kosztów operacyjnych o 10,0% do 2,13 mld USD.",
+          "en": "FY2017 revenue up 37.9% to $6.91B, 21.8% ROIC, and operating expenses up 10.0% to $2.13B."
+        },
+        "reasoning": {
+          "pl": "Wysoki wzrost sprzedaży (+37,9%) i ROIC 21,8% utrzymywały niską ocenę 2/5 i korzystny kierunek.",
+          "en": "37.9% sales growth and 21.8% ROIC kept the score low at 2/5 with a helpful direction."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA (NVDA) Financials",
+            "publisher": "CoreStock",
+            "year": "2026",
+            "url": "https://corestock.io/company/NVDA",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    },
+    "2018": {
+      "score": 2,
+      "impactDirection": "helps",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W FY2018 przychody wzrosły o 40,6% do 9,71 mld USD, zysk netto osiągnął 3,05 mld USD, a ROIC wzrósł do 32,4%. Silna rentowność i skala utrudniały nowym graczom dorównanie ofercie w obszarze GPU i obliczeń.",
+        "en": "In FY2018, revenue rose 40.6% to $9.71B, net income reached $3.05B, and ROIC climbed to 32.4%. Strong profitability and scale made it hard for newcomers to match NVIDIA's GPU and compute offering."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Wzrost przychodów FY2018 o 40,6% do 9,71 mld USD, zysk netto 3,05 mld USD oraz ROIC 32,4%.",
+          "en": "FY2018 revenue up 40.6% to $9.71B, $3.05B net income, and 32.4% ROIC."
+        },
+        "reasoning": {
+          "pl": "ROIC 32,4% i szybki wzrost sprzedaży podtrzymywały wysoką barierę skali i niską ocenę 2/5 z korzystnym wpływem.",
+          "en": "32.4% ROIC and rapid revenue growth sustained scale barriers and a low 2/5 score with a helpful impact."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA (NVDA) Financials",
+            "publisher": "CoreStock",
+            "year": "2026",
+            "url": "https://corestock.io/company/NVDA",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    },
+    "2019": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 1,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W FY2019 przychody wzrosły o 20,6% do 11,72 mld USD przy ROIC 33,6%, ale łączne koszty operacyjne wzrosły szybciej (+28,9% do 3,37 mld USD). Rosnące koszty operacyjne wskazywały na konieczność ciągłych nakładów na utrzymanie pozycji.",
+        "en": "In FY2019, revenue rose 20.6% to $11.72B with 33.6% ROIC, yet total operating expenses grew faster (+28.9% to $3.37B). Rising operating expenses pointed to ongoing outlays needed to sustain standing."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Wzrost przychodów FY2019 o 20,6% do 11,72 mld USD (ROIC 33,6%) przy wzroście łącznych kosztów operacyjnych o 28,9% do 3,37 mld USD.",
+          "en": "FY2019 revenue up 20.6% to $11.72B (33.6% ROIC) alongside total operating expenses rising 28.9% to $3.37B."
+        },
+        "reasoning": {
+          "pl": "Wyższa dynamika kosztów operacyjnych niż przychodów podniosła ocenę do 3/5 z mieszanym bilansem mimo wysokiego ROIC.",
+          "en": "Operating expenses outpacing revenue lifted the score to 3/5 with a mixed balance despite high ROIC."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA (NVDA) Financials",
+            "publisher": "CoreStock",
+            "year": "2026",
+            "url": "https://corestock.io/company/NVDA",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    },
+    "2020": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W FY2020 przychody spadły o 6,8% do 10,92 mld USD, a spółka odnotowywała konkurencję w półprzewodnikach i układach SoC (m.in. Broadcom, Intel, Qualcomm, Renesas, Samsung, Xilinx). Ekosystem CUDA nadal wzmacniał barierę wejścia.",
+        "en": "In FY2020, revenue fell 6.8% to $10.92B amid semiconductor and SoC competition (including Broadcom, Intel, Qualcomm, Renesas, Samsung, and Xilinx). The CUDA ecosystem still reinforced entry barriers."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Spadek przychodów FY2020 o 6,8% do 10,92 mld USD oraz wskazana konkurencja w półprzewodnikach i SoC (Broadcom, Intel, Qualcomm, Renesas, Samsung, Xilinx).",
+          "en": "FY2020 revenue down 6.8% to $10.92B alongside semiconductor and SoC competition (Broadcom, Intel, Qualcomm, Renesas, Samsung, Xilinx)."
+        },
+        "reasoning": {
+          "pl": "Konkurencja w SoC i spadek sprzedaży utrzymywały umiarkowaną ocenę 3/5 i mieszany bilans.",
+          "en": "SoC competition and lower sales kept the score moderate at 3/5 with a mixed balance."
+        },
+        "sources": [
+          {
+            "title": "FY2020 Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2020",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581020000010/nvda-2020x10k.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "NVIDIA (NVDA) Financials",
+            "publisher": "CoreStock",
+            "year": "2026",
+            "url": "https://corestock.io/company/NVDA",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    },
+    "2021": {
+      "score": 2,
+      "impactDirection": "helps",
+      "yoyDelta": -1,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Przejęcie Mellanox za 6,9 mld USD oraz architektura Ampere A100 i stos CUDA/NCCL podniosły barierę wejścia w centrach danych dzięki połączeniu obliczeń i sieci. Przychody w FY2021 wzrosły o 52,7% do 16,68 mld USD.",
+        "en": "Acquiring Mellanox for $6.9B along with Ampere A100 and CUDA/NCCL raised data center entry barriers by pairing compute and networking. FY2021 revenue jumped 52.7% to $16.68B."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Przejęcie Mellanox (6,9 mld USD), architektura Ampere A100 i stos CUDA/NCCL oraz wzrost przychodów FY2021 o 52,7% do 16,68 mld USD.",
+          "en": "Mellanox acquisition ($6.9B), Ampere A100 and CUDA/NCCL stack, and 52.7% FY2021 revenue growth to $16.68B."
+        },
+        "reasoning": {
+          "pl": "Pełnostosowa integracja GPU, sieci i CUDA/NCCL wzmocniła barierę wejścia, obniżając ocenę do 2/5 z korzystnym wpływem.",
+          "en": "Full-stack integration of GPUs, networking, and CUDA/NCCL strengthened entry barriers, lowering the score to 2/5 with a helpful impact."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA Annual Revenue History",
+            "publisher": "Tally",
+            "year": "2026",
+            "url": "https://tallycatalog.com/c/nvidia/annual-revenue",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "How Many Employees Does Nvidia Have?",
+            "publisher": "Bebop.ai",
+            "year": "2026",
+            "url": "https://bebop.ai/companies/nvidia-employees",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    },
+    "2022": {
+      "score": 2,
+      "impactDirection": "helps",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W FY2022 przychody wzrosły o 61,3% do 26,91 mld USD w ślad za adopcją stosu CUDA/NCCL i rozwiązań Mellanox w centrach danych i chmurze. Dojrzałość oprogramowania i skali utrudniała nowym graczom wejście w rdzeń AI.",
+        "en": "In FY2022, revenue rose 61.3% to $26.91B on CUDA/NCCL and Mellanox adoption in data centers and cloud. Software and scale maturity made entering core AI harder for newcomers."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Wzrost przychodów FY2022 o 61,3% do 26,91 mld USD oraz adopcja CUDA/NCCL i Mellanox w centrach danych i chmurze.",
+          "en": "FY2022 revenue up 61.3% to $26.91B and CUDA/NCCL and Mellanox adoption in data centers and cloud."
+        },
+        "reasoning": {
+          "pl": "Skok sprzedaży o 61,3% i siła ekosystemu CUDA/NCCL utrzymywały niską ocenę 2/5 z korzystnym kierunkiem.",
+          "en": "61.3% revenue growth and CUDA/NCCL ecosystem strength kept the score low at 2/5 with a helpful direction."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA Annual Revenue History",
+            "publisher": "Tally",
+            "year": "2026",
+            "url": "https://tallycatalog.com/c/nvidia/annual-revenue",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "How Many Employees Does Nvidia Have?",
+            "publisher": "Bebop.ai",
+            "year": "2026",
+            "url": "https://bebop.ai/companies/nvidia-employees",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    },
+    "2023": {
+      "score": 2,
+      "impactDirection": "helps",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W FY2023 (przychody 26,97 mld USD, +0,2%) ekosystem CUDA/NCCL i sieć Mellanox utrzymały pozycję standardu dla obciążeń AI w chmurze, a wysokie nakłady R&D (7 339 mln USD) podtrzymywały przewagę technologiczną utrudniającą nowe wejścia.",
+        "en": "In FY2023 ($26.97B revenue, +0.2%), CUDA/NCCL and Mellanox remained the cloud AI workload standard, while high R&D ($7,339M) sustained technical advantages that raised entry hurdles."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Przychody FY2023 26,97 mld USD (+0,2%), dominacja CUDA/NCCL i Mellanox w chmurze oraz nakłady R&D 7 339 mln USD.",
+          "en": "FY2023 revenue of $26.97B (+0.2%), cloud CUDA/NCCL and Mellanox dominance, and $7,339M R&D spend."
+        },
+        "reasoning": {
+          "pl": "Dominacja ekosystemu w chmurze i skok R&D utrzymywały niską podatność na nowe wejścia (2/5) z korzystnym wpływem.",
+          "en": "Cloud ecosystem dominance and higher R&D kept new-entrant exposure low (2/5) with a helpful impact."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA Annual Revenue History",
+            "publisher": "Tally",
+            "year": "2026",
+            "url": "https://tallycatalog.com/c/nvidia/annual-revenue",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "How Many Employees Does Nvidia Have?",
+            "publisher": "Bebop.ai",
+            "year": "2026",
+            "url": "https://bebop.ai/companies/nvidia-employees",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    },
+    "2024": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 1,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Przychody w FY2024 wzrosły o 125,9% do 60,92 mld USD (Compute & Networking 47,41 mld USD), lecz atrakcyjność rosnącego rynku AI przyciągała prace nad własnymi układami SoC u dużych klientów oraz działania rywali (m.in. Qualcomm, Renesas, Samsung).",
+        "en": "FY2024 revenue jumped 125.9% to $60.92B (Compute & Networking $47.41B), yet the booming AI market attracted in-house SoC efforts at major customers alongside rivals (including Qualcomm, Renesas, Samsung)."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Wzrost przychodów FY2024 o 125,9% do 60,92 mld USD (Compute & Networking 47,41 mld USD) przy rosnącym zainteresowaniu własnymi SoC klientów i działaniach rywali.",
+          "en": "FY2024 revenue up 125.9% to $60.92B (Compute & Networking $47.41B) amid rising customer SoC interest and rival moves."
+        },
+        "reasoning": {
+          "pl": "Skala ekosystemu NVIDII równoważyła rosnące prace nad alternatywnymi układami, podnosząc ocenę do 3/5 z mieszanym bilansem.",
+          "en": "NVIDIA's ecosystem scale balanced rising alternative-chip efforts, lifting the score to 3/5 with a mixed balance."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA Annual Revenue History",
+            "publisher": "Tally",
+            "year": "2026",
+            "url": "https://tallycatalog.com/c/nvidia/annual-revenue",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "NVIDIA FY2026 Form 10-K",
+            "publisher": "NVIDIA IR / SEC",
+            "year": "2026",
+            "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/q4/10K-NVDA.pdf",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2025": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W FY2025 przychody wzrosły o 114,2% do 130,50 mld USD (Compute & Networking 116,19 mld USD) przy wdrażaniu platformy Blackwell, a rywalizacja o pamięć HBM oraz projekty własnych układów u dużych klientów podtrzymywały presję konkurencyjną. Skala platformy nadal chroniła rdzeń oferty.",
+        "en": "In FY2025, revenue rose 114.2% to $130.50B (Compute & Networking $116.19B) on Blackwell rollout, while HBM competition and custom chip projects at major customers sustained competitive pressure. Platform scale still protected core offerings."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Przychody FY2025 130,50 mld USD (+114,2%, Compute & Networking 116,19 mld USD), wdrożenie Blackwell oraz presja HBM i własnych układów klientów.",
+          "en": "FY2025 revenue of $130.50B (+114.2%, Compute & Networking $116.19B), Blackwell rollout, and HBM pressure plus customer custom chips."
+        },
+        "reasoning": {
+          "pl": "Własne prace nad układami i konkurencja o HBM utrzymywały umiarkowaną ocenę 3/5 i mieszany wpływ.",
+          "en": "Custom chip efforts and HBM competition kept the score moderate at 3/5 with a mixed impact."
+        },
+        "sources": [
+          {
+            "title": "How Many Employees Does Nvidia Have?",
+            "publisher": "Bebop.ai",
+            "year": "2026",
+            "url": "https://bebop.ai/companies/nvidia-employees",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "NVIDIA Announces Financial Results for Q4 and FY2026",
+            "publisher": "SEC / NVIDIA",
+            "year": "2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2026": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Przy przychodach 215,94 mld USD w FY2026 (+65%, Data Center 193,7 mld USD) spółka rozwijała Blackwell i Blackwell Ultra oraz zawarła umowę licencyjną na IP z Groq (system Groq 3 LPX dla wnioskowania AI), aktywnie wzmacniając pozycję wobec nowych architektur inferencyjnych.",
+        "en": "On $215.94B FY2026 revenue (+65%, Data Center $193.7B), NVIDIA advanced Blackwell and Blackwell Ultra and signed an IP licensing deal with Groq (Groq 3 LPX inference system), actively reinforcing standing against new inference architectures."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Przychody FY2026 215,94 mld USD (+65%, Data Center 193,7 mld USD), rozwój Blackwell/Blackwell Ultra oraz umowa licencyjna IP z Groq (Groq 3 LPX).",
+          "en": "FY2026 revenue of $215.94B (+65%, Data Center $193.7B), Blackwell/Blackwell Ultra progress, and Groq IP licensing deal (Groq 3 LPX)."
+        },
+        "reasoning": {
+          "pl": "Skala w Data Center i licencjonowanie IP od Groq równoważyły nowe inicjatywy inferencyjne, utrzymując ocenę 3/5 i mieszany bilans.",
+          "en": "Data Center scale and licensing Groq IP balanced new inference efforts, keeping the score at 3/5 with a mixed balance."
+        },
+        "sources": [
+          {
+            "title": "CFO Commentary on Third Quarter Fiscal 2027 Results",
+            "publisher": "SEC EDGAR",
+            "year": "2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "Nvidia (NVDA) Stock Risk Analysis",
+            "publisher": "TipRanks",
+            "year": "2026",
+            "url": "https://www.tipranks.com/stocks/nvda/risk-factors",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "NVIDIA Announces Financial Results for Q4 and FY2026",
+            "publisher": "SEC / NVIDIA",
+            "year": "2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2027": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W 9M FY2027 przychody osiągnęły 293,68 mld USD (115,8 mld USD w Q3, Data Center 107,6 mld USD), a dostawy Vera Rubin NVL72 i Vera CPU ruszyły obok Blackwell Ultra. Wysoka kapitałochłonność i złożoność pełnostosowych systemów AI utrzymywały umiarkowaną ocenę 3/5.",
+        "en": "In 9M FY2027, revenue reached $293.68B ($115.8B in Q3, Data Center $107.6B), with Vera Rubin NVL72 and Vera CPU shipments starting alongside Blackwell Ultra. High capital intensity and full-stack AI system complexity kept the rating moderate at 3/5."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "Przychody 9M FY2027 na poziomie 293,68 mld USD (115,8 mld USD w Q3, Data Center 107,6 mld USD) oraz start dostaw Vera Rubin NVL72 i Vera CPU obok Blackwell Ultra.",
+          "en": "9M FY2027 revenue of $293.68B ($115.8B in Q3, Data Center $107.6B) and start of Vera Rubin NVL72 and Vera CPU shipments alongside Blackwell Ultra."
+        },
+        "reasoning": {
+          "pl": "Złożoność systemów rack-scale i kapitałochłonność utrzymują barierę wejścia, ale intensywna konkurencja AI zachowuje ocenę 3/5 i wpływ mieszany.",
+          "en": "Rack-scale complexity and capital intensity sustain entry hurdles, while intense AI competition keeps the score at 3/5 with a mixed impact."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+            "publisher": "NVIDIA Investor Relations",
+            "year": "2026",
+            "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "NVIDIA FY2027 Q3 Earnings Analysis 2026",
+            "publisher": "Longbridge",
+            "year": "2026",
+            "url": "https://longbridge.com/en/academy/accounting/blog/how-to-read-nvidia-s-fy2027-q3-earnings-beyond-doubled-revenue-what-do-the-supply-chain-and-risks-signal-101704",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    }
+  }
+}
