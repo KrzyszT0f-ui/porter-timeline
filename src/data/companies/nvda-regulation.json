@@ -1,0 +1,1277 @@
+{
+  "companyId": "nvda",
+  "ticker": "NVDA",
+  "dimension": "regulation",
+  "scaleNote": {
+    "pl": "Skala 1-5: 1 = bardzo niska presja regulacyjna i geopolityczna, 5 = bardzo wysoka presja regulacyjna, prawna i geopolityczna",
+    "en": "Scale 1-5: 1 = very low regulatory and geopolitical pressure, 5 = very high regulatory, legal, and geopolitical pressure"
+  },
+  "years": {
+    "1995": {
+      "score": 1,
+      "impactDirection": "helps",
+      "yoyDelta": null,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W 1995 r. w dostępnych wyciągach z prospektu Form S-1 nie odnotowano wobec NVIDII postępowań antymonopolowych, sankcji eksportowych ani sporów sądowych. Działalność opierała się na standardowych umowach rozwojowych i licencyjnych z partnerem produkcyjnym oraz stroną trzecią w projekcie NV2.",
+        "en": "In 1995, available Form S-1 excerpts show no antitrust proceedings, export sanctions, or lawsuits against NVIDIA. Operations relied on standard development and licensing agreements with its manufacturing partner and NV2 third party."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W 1995 r. brak postępowań antymonopolowych, sankcji eksportowych i sporów sądowych w wyciągach Form S-1; standardowe umowy rozwojowe i licencyjne.",
+          "en": "In 1995, no antitrust proceedings, export sanctions, or lawsuits in Form S-1 excerpts; standard development and licensing agreements."
+        },
+        "reasoning": {
+          "pl": "Brak barier regulacyjnych, ceł czy sporów sądowych pozwalał skupić się na pracach produktowych bez obciążeń prawnych (ocena 1/5, kierunek korzystny).",
+          "en": "Absence of regulatory barriers, tariffs, or litigation let NVIDIA focus on product work without legal drag (1/5 score, helpful direction)."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA CORP — Form S-1",
+            "publisher": "SEC / CloudFront",
+            "year": "1998",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/2e8d23eb-0190-4ba7-8355-9970e1a2d36e.pdf",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "1996": {
+      "score": 1,
+      "impactDirection": "helps",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W 1996 r. w cytowanych fragmentach Form S-1 nie wykazano żadnych postępowań regulacyjnych, celnych ani sporów sądowych przeciwko spółce. Ekspozycja prawna ograniczała się do wykonywania umów rozwojowych z STMicroelectronics oraz zewnętrznym partnerem projektu NV2.",
+        "en": "In 1996, cited Form S-1 excerpts show no regulatory proceedings, customs actions, or lawsuits against the company. Legal exposure remained limited to development agreements with STMicroelectronics and the NV2 external partner."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W 1996 r. brak postępowań regulacyjnych, celnych lub sporów sądowych w wyciągach Form S-1; realizacja umów rozwojowych z STMicroelectronics i partnerem NV2.",
+          "en": "In 1996, no regulatory proceedings, customs actions, or lawsuits in Form S-1 excerpts; executing development contracts with STMicroelectronics and the NV2 partner."
+        },
+        "reasoning": {
+          "pl": "Spokojne otoczenie prawno-regulacyjne nie ograniczało działań rozwojowych spółki (ocena 1/5, wpływ korzystny).",
+          "en": "A quiet legal and regulatory backdrop did not constrain company development (1/5 score, helpful impact)."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA CORP — Form S-1",
+            "publisher": "SEC / CloudFront",
+            "year": "1998",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/2e8d23eb-0190-4ba7-8355-9970e1a2d36e.pdf",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "1997": {
+      "score": 2,
+      "impactDirection": "mixed",
+      "yoyDelta": 1,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W 1997 r. prospekt Form S-1 nie odnotowywał wyroków ani kar regulacyjnych, ale zwracał uwagę na rosnące ryzyko roszczeń patentowych wraz ze wzrostem wolumenu sprzedaży na rynku szacowanym przez Mercury Research na 8,6 mln akceleratorów 3D. Spółka działała jeszcze jako podmiot niepubliczny w Kalifornii ze skumulowanym deficytem ok. 14,0 mln USD na 31.12.1997 r.",
+        "en": "In 1997, the Form S-1 noted no rulings or regulatory penalties, but highlighted rising patent claim risk as sales scaled in a market estimated by Mercury Research at 8.6M 3D accelerators. NVIDIA still operated as a private California entity with an accumulated deficit of ~$14.0M as of December 31, 1997."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W 1997 r. brak kar regulacyjnych w S-1 przy rosnącym ryzyku roszczeń patentowych na rynku 8,6 mln akceleratorów 3D oraz skumulowanym deficycie ok. 14,0 mln USD na 31.12.1997 r.",
+          "en": "In 1997, no regulatory penalties in S-1 amid rising patent claim risk in an 8.6M 3D accelerator market and ~$14.0M accumulated deficit as of Dec 31, 1997."
+        },
+        "reasoning": {
+          "pl": "Brak sankcji regulacyjnych był korzystny, ale rosnące ryzyko patentowe przy skali rynku 3D podniosło ocenę do 2/5 z mieszanym bilansem.",
+          "en": "Lack of regulatory penalties was favorable, while rising patent risk at 3D market scale lifted the score to 2/5 with a mixed balance."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA CORP — Form S-1",
+            "publisher": "SEC / CloudFront",
+            "year": "1998",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/2e8d23eb-0190-4ba7-8355-9970e1a2d36e.pdf",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "NVIDIA CORP — Form S-1",
+            "publisher": "SEC / CloudFront",
+            "year": "1998",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/e198721c-58f6-4772-8633-cb95ca474654.pdf",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "1998": {
+      "score": 4,
+      "impactDirection": "hurts",
+      "yoyDelta": 2,
+      "jumpJustification": {
+        "pl": "Skok oceny presji regulacyjnej i geopolitycznej o +2 pkt r/r.",
+        "en": "Government, regulation & geopolitics pressure score shifted by +2 pts YoY."
+      },
+      "rationale": {
+        "pl": "W 1998 r. dokumenty Form S-1 ujawniły bezpośrednią presję sporów patentowych z SGI (pozew z kwietnia 1998 r.), S3 oraz 3dfx, niosących ryzyko potrójnych odszkodowań, zakazu sprzedaży lub wymuszonego licencjonowania. W kwietniu 1998 r. spółka przeniosła też rejestrację z Kalifornii do Delaware przed rejestracją w SEC pod IPO.",
+        "en": "In 1998, Form S-1 filings revealed direct patent litigation pressure from SGI (April 1998 suit), S3, and 3dfx, carrying risks of treble damages, sales injunctions, or forced licensing. In April 1998, NVIDIA also reincorporated from California to Delaware ahead of SEC registration for its IPO."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W 1998 r. spory patentowe z SGI (pozew z IV 1998 r.), S3 i 3dfx (ryzyko potrójnych odszkodowań/zakazu sprzedaży) oraz przeniesienie rejestracji do Delaware (IV 1998) pod IPO.",
+          "en": "In 1998, patent disputes with SGI (Apr 1998 suit), S3, and 3dfx (treble-damage/injunction risk) plus Delaware reincorporation (Apr 1998) for IPO."
+        },
+        "reasoning": {
+          "pl": "Jednoczesne spory patentowe z trzema podmiotami z ryzykiem zakazu sprzedaży i potrójnych odszkodowań podniosły presję prawną do 4/5 z niekorzystnym wpływem.",
+          "en": "Concurrent patent disputes with three parties carrying injunction and treble-damage risks lifted legal pressure to 4/5 with an adverse impact."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA CORP — Form S-1",
+            "publisher": "SEC / CloudFront",
+            "year": "1998",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/2e8d23eb-0190-4ba7-8355-9970e1a2d36e.pdf",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "NVIDIA CORP — Form S-1",
+            "publisher": "SEC / CloudFront",
+            "year": "1998",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/e198721c-58f6-4772-8633-cb95ca474654.pdf",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "1999": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": -1,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Wejście na Nasdaq (22 stycznia 1999 r.) objęło spółkę stałym nadzorem SEC, a późniejszy przegląd wykazał nieprawidłowości w datowaniu grantów opcyjnych sięgające okresu od styczniowego debiutu. Własność intelektualna obejmowała uregulowanie sporów z S3 i SGI na początku roku oraz pozew przeciwko 3dfx Interactive.",
+        "en": "Listing on Nasdaq (January 22, 1999) brought ongoing SEC oversight, and a later review found option grant dating irregularities starting from the January IPO. IP activity included settling with S3 and SGI early in the year while suing 3dfx Interactive."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W 1999 r. wejście na Nasdaq (22.01.1999) i stały nadzór SEC, uregulowanie sporów z S3 i SGI, pozew przeciw 3dfx oraz późniejsze wykrycie błędów datowania opcji od debiutu.",
+          "en": "In 1999, Nasdaq listing (Jan 22, 1999) and ongoing SEC oversight, S3/SGI settlements, 3dfx lawsuit, and later-identified option dating errors from IPO."
+        },
+        "reasoning": {
+          "pl": "Zamknięcie sporów z S3 i SGI złagodziło część presji patentowej, lecz nadzór SEC, spór z 3dfx i wczesne błędy datowania opcji utrzymywały ocenę 3/5 i mieszany bilans.",
+          "en": "Settling with S3 and SGI eased part of the patent pressure, while SEC oversight, the 3dfx suit, and early option dating errors kept the score at 3/5 with a mixed balance."
+        },
+        "sources": [
+          {
+            "title": "Form 10-K (FY2002)",
+            "publisher": "SEC EDGAR",
+            "year": "2002",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287002002262/d10k.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "Fiscal 2007 Annual Report on Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2007",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581007000008/fy2007annualreportonform10-k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2000": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Sprawozdanie za FY2000 zostało później skorygowane w raporcie za rok 2002 po przeglądzie na wniosek SEC, co podniosło zysk netto z 38,1 do 41,0 mln USD po korekcie rezerw na zwroty produktów. Późniejszy audyt ujawnił też w FY2000 błędy dat wyceny opcji na 1,177 mln USD, a na rynku trwała rywalizacja sądowa z 3dfx.",
+        "en": "FY2000 results were later restated in the 2002 filing after an SEC-requested review, lifting net income from $38.1M to $41.0M following product return reserve adjustments. A later audit also found $1.177M in FY2000 option pricing date errors amid ongoing litigation with 3dfx."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2000 korekta sprawozdania po przeglądzie na wniosek SEC (zysk netto z 38,1 do 41,0 mln USD), błędy dat wyceny opcji 1,177 mln USD oraz spór sądowy z 3dfx.",
+          "en": "In FY2000, filing restatement after SEC-requested review (net income from $38.1M to $41.0M), $1.177M option pricing date errors, and 3dfx litigation."
+        },
+        "reasoning": {
+          "pl": "Korekta sprawozdawcza po przeglądzie na wniosek SEC, błędy datowania opcji i spór z 3dfx utrzymywały umiarkowaną presję prawno-regulacyjną (3/5) i mieszany wpływ.",
+          "en": "Filing restatement after SEC-requested review, option dating errors, and 3dfx litigation kept legal/regulatory pressure moderate (3/5) with a mixed impact."
+        },
+        "sources": [
+          {
+            "title": "Form 10-K (FY2002)",
+            "publisher": "SEC EDGAR",
+            "year": "2002",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287002002262/d10k.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "Fiscal 2007 Annual Report on Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2007",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581007000008/fy2007annualreportonform10-k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2001": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Grudniowa umowa przejęcia aktywów 3dfx (15.12.2000) otworzyła drogę do sądowego zakończenia wieloletniego sporu patentowego między obiema spółkami. W sprawozdaniu za FY2001 dokonano później korekty obniżającej zysk netto z 99,9 do 98,5 mln USD oraz zidentyfikowano błędy datowania opcji na 9,230 mln USD.",
+        "en": "The December 3dfx asset purchase agreement (Dec 15, 2000) paved the way to end their long-running patent dispute in court. FY2001 financials were later restated lower from $99.9M to $98.5M in net income, and $9.230M in option dating errors were identified."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2001 umowa z 3dfx (15.12.2000) otwierająca drogę do zakończenia sporu patentowego, korekta zysku netto z 99,9 do 98,5 mln USD oraz błędy datowania opcji 9,230 mln USD.",
+          "en": "In FY2001, Dec 15, 2000 3dfx agreement paving the way to end patent dispute, net income restatement from $99.9M to $98.5M, and $9.230M option dating errors."
+        },
+        "reasoning": {
+          "pl": "Wygaszenie sporu z 3dfx było pozytywne, ale późniejsze korekty księgowe i wzrost błędów datowania opcji do 9,230 mln USD utrzymywały ocenę 3/5.",
+          "en": "Resolving the 3dfx dispute was positive, while later accounting restatements and $9.230M in option dating errors kept the score at 3/5."
+        },
+        "sources": [
+          {
+            "title": "Form 10-K (FY2002)",
+            "publisher": "SEC EDGAR",
+            "year": "2002",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287002002262/d10k.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "Fiscal 2007 Annual Report on Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2007",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581007000008/fy2007annualreportonform10-k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2002": {
+      "score": 4,
+      "impactDirection": "hurts",
+      "yoyDelta": 1,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Po sądowym umorzeniu sporu z 3dfx (26.04.2001) ciężar regulacyjny przesunął się na kontrolę finansową, gdy w styczniu 2002 r. Komitet Audytu rozpoczął na wniosek SEC przegląd skutkujący korektą sprawozdań za FY2000, FY2001 i trzy kwartały FY2002. Wpłynął też pozew zbiorowy akcjonariusza (19.02.2002), a audyt wykazał 21,390 mln USD błędów dat wyceny opcji w FY2002.",
+        "en": "After court dismissal of the 3dfx suit (Apr 26, 2001), regulatory focus shifted to financial controls as the Audit Committee began an SEC-requested review in January 2002 restating FY2000, FY2001, and three quarters of FY2002. A shareholder class action followed (Feb 19, 2002), and audits found $21.390M in FY2002 option pricing date errors."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2002 przegląd Komitetu Audytu na wniosek SEC (I 2002), korekty sprawozdań za FY2000–FY2002, pozew zbiorowy akcjonariusza (19.02.2002) oraz 21,390 mln USD błędów datowania opcji.",
+          "en": "In FY2002, SEC-requested Audit Committee review (Jan 2002), FY2000–FY2002 restatements, shareholder class action (Feb 19, 2002), and $21.390M option dating errors."
+        },
+        "reasoning": {
+          "pl": "Korekty sprawozdań po przeglądzie na wniosek SEC, pozew zbiorowy i rosnące błędy datowania opcji (21,390 mln USD) podniosły presję regulacyjno-prawną do 4/5 z niekorzystnym wpływem.",
+          "en": "Restatements after SEC-requested review, class action litigation, and $21.390M option dating errors lifted regulatory/legal pressure to 4/5 with an adverse impact."
+        },
+        "sources": [
+          {
+            "title": "Form 10-K (FY2002)",
+            "publisher": "SEC EDGAR",
+            "year": "2002",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287002002262/d10k.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "Form 10-Q (FY2002)",
+            "publisher": "SEC EDGAR",
+            "year": "2002",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287002004623/d10q.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "Fiscal 2007 Annual Report on Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2007",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581007000008/fy2007annualreportonform10-k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2003": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": -1,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Po złożeniu skorygowanych sprawozdań w maju 2002 r. spółka zawarła w 2003 r. ugodę z SEC według analizy prawnej byłego urzędnika tego organu. Jednocześnie 68% sprzedaży międzynarodowej niosło ryzyko ceł i licencji eksportowych, a przegląd opcyjny wykazał w księgach FY2003 korekty na 27,051 mln USD.",
+        "en": "After filing restated results in May 2002, NVIDIA settled with the SEC in 2003 per a former SEC official's legal analysis. Meanwhile, 68% international sales carried tariff and export license risks, and an option review identified $27.051M in FY2003 adjustments."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2003 ugoda z SEC po skorygowanych sprawozdaniach (V 2002), 68% sprzedaży poza Amerykami (ryzyko ceł/licencji eksportowych) oraz korekty opcyjne 27,051 mln USD.",
+          "en": "In FY2003, SEC settlement after restated filings (May 2002), 68% non-Americas sales (tariff/export license risk), and $27.051M option adjustments."
+        },
+        "reasoning": {
+          "pl": "Ugoda z SEC ograniczyła bieżącą eskalację, ale 68% sprzedaży zagranicznej i korekty opcyjne utrzymywały umiarkowaną presję 3/5 i mieszany bilans.",
+          "en": "The SEC settlement limited immediate escalation, while 68% international sales and option adjustments kept pressure moderate at 3/5 with a mixed balance."
+        },
+        "sources": [
+          {
+            "title": "Form 10-Q (FY2002)",
+            "publisher": "SEC EDGAR",
+            "year": "2002",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287002004623/d10q.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "Annual Report on Form 10-K (FY2004)",
+            "publisher": "SEC EDGAR",
+            "year": "2004",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104596903001196/d10k.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "Fiscal 2007 Annual Report on Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2007",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581007000008/fy2007annualreportonform10-k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2004": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Ugoda z Microsoftem z 6 lutego 2003 r. zamknęła spór cenowy wokół Xbox, lecz 75% sprzedaży poza Amerykami utrzymywało ekspozycję na cła, kontyngenty i opóźnienia licencji eksportowych. Późniejszy przegląd księgowy wykazał, że w FY2004 skumulowały się najwyższe błędy datowania opcji na 37,626 mln USD.",
+        "en": "The February 6, 2003 Microsoft settlement ended Xbox pricing friction, yet 75% non-Americas sales kept exposure to tariffs, quotas, and export license delays. A later accounting review showed FY2004 held the largest option dating errors at $37.626M."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2004 ugoda z Microsoftem (6.02.2003), 75% sprzedaży poza Amerykami (cła, kwoty, licencje eksportowe) oraz 37,626 mln USD błędów datowania opcji.",
+          "en": "In FY2004, Microsoft settlement (Feb 6, 2003), 75% non-Americas sales (tariffs, quotas, export licenses), and $37.626M option dating errors."
+        },
+        "reasoning": {
+          "pl": "Wysoki udział rynków zagranicznych (75%) i późniejsze korekty opcyjne (37,626 mln USD) utrzymywały umiarkowaną ocenę 3/5 i mieszany wpływ.",
+          "en": "75% non-Americas sales and later option adjustments ($37.626M) kept the score moderate at 3/5 with a mixed impact."
+        },
+        "sources": [
+          {
+            "title": "Annual Report on Form 10-K (FY2004)",
+            "publisher": "SEC EDGAR",
+            "year": "2004",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104596903001196/d10k.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "Fiscal 2007 Annual Report on Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2007",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581007000008/fy2007annualreportonform10-k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2005": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Dnia 19 października 2004 r. OPTi złożyła w Teksasie pozew przeciwko NVIDII o naruszenie pięciu patentów w chipsetach, żądając odszkodowań i potrójnych kar. Przy udziale sprzedaży poza Amerykami na poziomie 76% utrzymywało się ryzyko ograniczeń eksportowych, a korekta opcyjna za FY2005 wyniosła 19,507 mln USD.",
+        "en": "On October 19, 2004, OPTi sued NVIDIA in Texas alleging infringement of five chipset patents and seeking damages and treble penalties. With non-Americas sales at 76%, export restriction risk persisted, and FY2005 option adjustments totaled $19.507M."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2005 pozew OPTi z 19.10.2004 r. o naruszenie pięciu patentów (żądanie potrójnych kar), 76% sprzedaży poza Amerykami oraz korekta opcyjna 19,507 mln USD.",
+          "en": "In FY2005, OPTi suit (Oct 19, 2004) over five patents (treble penalties sought), 76% non-Americas sales, and $19.507M option adjustment."
+        },
+        "reasoning": {
+          "pl": "Pozew patentowy OPTi i 76% sprzedaży zagranicznej utrzymywały umiarkowaną presję prawno-regulacyjną (3/5) z mieszanym bilansem.",
+          "en": "The OPTi patent suit and 76% non-Americas sales kept legal/regulatory pressure moderate (3/5) with a mixed balance."
+        },
+        "sources": [
+          {
+            "title": "Annual Report on Form 10-K (FY2005)",
+            "publisher": "SEC EDGAR",
+            "year": "2005",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581005000008/annualreport.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "Fiscal 2007 Annual Report on Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2007",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581007000008/fy2007annualreportonform10-k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2006": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Unijna dyrektywa WEEE dotycząca odpowiedzialności za recykling elektroniki (po 15 sierpnia 2005 r.) oraz trwający spór patentowy z OPTi zwiększyły koszty zgodności regulacyjnej i prawnej. Raport Form 10-K za FY2006 wymagał też późniejszej korekty księgowej z tytułu błędów datowania opcji na 5,952 mln USD.",
+        "en": "The EU WEEE directive on electronics recycling (after August 15, 2005) and ongoing OPTi patent litigation raised regulatory and legal compliance costs. The FY2006 Form 10-K also required a later accounting adjustment of $5.952M for option dating errors."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2006 unijna dyrektywa WEEE (po 15.08.2005 r.), trwający spór z OPTi oraz późniejsza korekta opcyjna za FY2006 na 5,952 mln USD.",
+          "en": "In FY2006, EU WEEE directive (after Aug 15, 2005), ongoing OPTi dispute, and later FY2006 option adjustment of $5.952M."
+        },
+        "reasoning": {
+          "pl": "Obowiązki środowiskowe WEEE, spór patentowy OPTi i korekta opcyjna utrzymywały umiarkowaną presję regulacyjną (3/5) i mieszany wpływ.",
+          "en": "WEEE recycling rules, the OPTi patent dispute, and option adjustments kept regulatory pressure moderate (3/5) with a mixed impact."
+        },
+        "sources": [
+          {
+            "title": "Fiscal 2007 Annual Report on Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2007",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581007000008/fy2007annualreportonform10-k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2007": {
+      "score": 5,
+      "impactDirection": "hurts",
+      "yoyDelta": 2,
+      "jumpJustification": {
+        "pl": "Skok oceny presji regulacyjnej i geopolitycznej o +2 pkt r/r.",
+        "en": "Government, regulation & geopolitics pressure score shifted by +2 pts YoY."
+      },
+      "rationale": {
+        "pl": "Od 1 lipca 2006 r. obowiązywała unijna dyrektywa RoHS, w sierpniu 2006 r. SEC wszczęła dochodzenie ws. grantów opcyjnych (10 pozwów pochodnych od września 2006 r.), a 29 listopada 2006 r. DOJ doręczył wezwanie antymonopolowe ws. kart graficznych (42 pozwy zbiorowe do połowy marca 2007 r.). Zawarto też ugodę z OPTi za 11,0 mln USD.",
+        "en": "From July 1, 2006, the EU RoHS directive took effect, in August 2006 the SEC opened an option-grant probe (10 derivative suits from September 2006), and on November 29, 2006 the DOJ issued a graphics antitrust subpoena (42 class actions by mid-March 2007). NVIDIA also settled with OPTi for $11.0M."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2007: dyrektywa RoHS (od 1.07.2006 r.), dochodzenie SEC ws. opcji (VIII 2006; 10 pozwów pochodnych), wezwanie antymonopolowe DOJ (29.11.2006; 42 pozwy zbiorowe) oraz ugoda z OPTi (11,0 mln USD).",
+          "en": "In FY2007: EU RoHS (from Jul 1, 2006), SEC option probe (Aug 2006; 10 derivative suits), DOJ antitrust subpoena (Nov 29, 2006; 42 class actions), and $11.0M OPTi settlement."
+        },
+        "reasoning": {
+          "pl": "Jednoczesne dochodzenie SEC, wezwanie antymonopolowe DOJ, fala pozwów zbiorowych i pochodnych oraz regulacje RoHS podniosły presję do maksimum (5/5) z niekorzystnym wpływem.",
+          "en": "Concurrent SEC and DOJ actions, waves of class and derivative suits, and RoHS rules lifted pressure to maximum (5/5) with an adverse impact."
+        },
+        "sources": [
+          {
+            "title": "Fiscal 2007 Annual Report on Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2007",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581007000008/fy2007annualreportonform10-k.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "Docket 9302 Rambus - Federal Trade Commission",
+            "publisher": "Federal Trade Commission",
+            "year": "2006",
+            "url": "https://www.ftc.gov/sites/default/files/documents/cases/2006/08/060802commissionopinion.pdf",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    },
+    "2008": {
+      "score": 4,
+      "impactDirection": "hurts",
+      "yoyDelta": -1,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Według analizy prawnej byłego urzędnika SEC dochodzenie tego organu ws. opcji zamknięto w październiku 2007 r. bez zarzutów, ale przez cały FY2008 spółkę obciążało śledztwo antymonopolowe DOJ i powiązane pozwy zbiorowe. Weszły też w życie chińskie (od 1 marca 2007 r.) oraz kalifornijskie przepisy wzorowane na RoHS.",
+        "en": "Per a former SEC official's legal analysis, the SEC option probe closed in October 2007 without charges, yet the DOJ antitrust investigation and related class actions weighed through FY2008. Chinese (from March 1, 2007) and California RoHS-like hazardous substance rules also took effect."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2008 zamknięcie dochodzenia SEC ws. opcji (X 2007) bez zarzutów, trwające śledztwo DOJ i pozwy zbiorowe oraz wejście w życie chińskich (od 1.03.2007 r.) i kalifornijskich przepisów RoHS.",
+          "en": "In FY2008, SEC option probe closed (Oct 2007) without charges, ongoing DOJ probe and class actions, and Chinese (from Mar 1, 2007) and California RoHS-like rules taking effect."
+        },
+        "reasoning": {
+          "pl": "Zamknięcie wątku SEC złagodziło jeden front, lecz śledztwo DOJ, pozwy zbiorowe i regulacje RoHS w Chinach/Kalifornii utrzymywały wysoką presję 4/5 z niekorzystnym wpływem.",
+          "en": "Closing the SEC probe eased one front, while the DOJ investigation, class actions, and China/California RoHS rules kept pressure high at 4/5 with an adverse impact."
+        },
+        "sources": [
+          {
+            "title": "Fiscal 2007 Annual Report on Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2007",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581007000008/fy2007annualreportonform10-k.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "FY2008 Annual Report on Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2008",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581008000011/fy2008annualreportonform10k.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "FY2010 Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2010",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581010000006/fy2010form10k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2009": {
+      "score": 4,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Dnia 10 października 2008 r. DOJ powiadomił NVIDIĘ o zamknięciu śledztwa antymonopolowego bez zarzutów. Mimo tego 10 lipca 2008 r. Rambus pozwał spółkę o naruszenie 17 patentów (co wywołało pozew antymonopolowy NVIDII dzień później), a 6 listopada 2008 r. złożył skargę do ITC o zakaz importu wybranych produktów.",
+        "en": "On October 10, 2008, the DOJ notified NVIDIA that its antitrust investigation closed without charges. Even with that relief, Rambus sued over 17 patents on July 10, 2008 (triggering an antitrust countersuit a day later) and filed an ITC import-ban complaint on November 6, 2008."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2009 zamknięcie śledztwa antymonopolowego DOJ bez zarzutów (10.10.2008), pozew patentowy Rambusa (10.07.2008, 17 patentów) i kontropozew antymonopolowy oraz skarga do ITC (6.11.2008).",
+          "en": "In FY2009, DOJ antitrust probe closed without charges (Oct 10, 2008), Rambus 17-patent suit (Jul 10, 2008) and antitrust countersuit, and ITC complaint (Nov 6, 2008)."
+        },
+        "reasoning": {
+          "pl": "Zamknięcie śledztwa DOJ przyniosło ulgę, ale spór z Rambusem i skarga do ITC z ryzykiem zakazu importu utrzymywały wysoką ocenę 4/5 i mieszany bilans.",
+          "en": "DOJ probe closure brought relief, while Rambus litigation and the ITC import-ban complaint kept pressure high at 4/5 with a mixed balance."
+        },
+        "sources": [
+          {
+            "title": "FY2008 Annual Report on Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2008",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581008000011/fy2008annualreportonform10k.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "NVIDIA CORP 10-K (2009)",
+            "publisher": "NVIDIA Investor Relations",
+            "year": "2009",
+            "url": "https://s201.q4cdn.com/141608511/files/doc_financials/quarterly_reports/2009/10K-2009-Q4.pdf",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "FY2010 Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2010",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581010000006/fy2010form10k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2010": {
+      "score": 5,
+      "impactDirection": "hurts",
+      "yoyDelta": 1,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Presja prawna wróciła do maksimum przez pozew Intela (17.02.2009) oraz sprawę przed ITC z Rambusem, gdzie po przesłuchaniach z października 2009 r. sędzia administracyjny wydał wstępne orzeczenie o ważności, naruszeniu i wykonalności trzech patentów Rambusa (ryzyko zakazu importu). Decyzja w UE zobowiązała Rambusa do pięcioletniej otwartej licencji, a spółka odzyskała 45,4 mln USD z ubezpieczeń.",
+        "en": "Legal pressure returned to peak levels from Intel's lawsuit (Feb 17, 2009) and the ITC case with Rambus, where after October 2009 hearings an administrative judge issued an initial ruling finding three Rambus patents valid, infringed, and enforceable (import-ban risk). An EU decision required Rambus to offer a five-year open license, and NVIDIA recovered $45.4M from insurance."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2010 pozew Intela (17.02.2009), wstępne orzeczenie ITC dot. trzech patentów Rambusa (ryzyko zakazu importu), 5-letnia otwarta licencja Rambusa w UE oraz 45,4 mln USD odzysku z ubezpieczeń.",
+          "en": "In FY2010, Intel lawsuit (Feb 17, 2009), ITC initial ruling on three Rambus patents (import-ban risk), 5-year EU open-license commitment by Rambus, and $45.4M insurance recovery."
+        },
+        "reasoning": {
+          "pl": "Pozew Intela oraz wstępne orzeczenie w ITC z ryzykiem zakazu importu podniosły presję prawno-regulacyjną do maksimum (5/5) z niekorzystnym wpływem.",
+          "en": "Intel's suit and the ITC initial ruling with import-ban risk lifted legal/regulatory pressure to maximum (5/5) with an adverse impact."
+        },
+        "sources": [
+          {
+            "title": "FY2010 Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2010",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581010000006/fy2010form10k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2011": {
+      "score": 2,
+      "impactDirection": "mixed",
+      "yoyDelta": -3,
+      "jumpJustification": {
+        "pl": "Skok oceny presji regulacyjnej i geopolitycznej o -3 pkt r/r.",
+        "en": "Government, regulation & geopolitics pressure score shifted by -3 pts YoY."
+      },
+      "rationale": {
+        "pl": "Zgromadzone wyciągi sprawozdawcze dla FY2011 (zakończonego 30 stycznia 2011 r.) nie wykazują ceł, barier antymonopolowych ani kontroli eksportu ograniczających sprzedaż. Jednocześnie w dokumentacji Form 10-K odnotowano spory zbiorowe, w których spółka złożyła pisma procesowe z kancelarią Milberg LLP 4 marca 2011 r.",
+        "en": "Collected filing excerpts for FY2011 (ended January 30, 2011) show no tariffs, antitrust barriers, or export controls restricting sales. At the same time, Form 10-K records note class action litigation with filings alongside Milberg LLP made on March 4, 2011."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2011 brak ceł, barier antymonopolowych lub kontroli eksportu w dostępnych wyciągach oraz odnotowane spory zbiorowe (pisma z Milberg LLP z 4.03.2011 r.).",
+          "en": "In FY2011, no tariffs, antitrust barriers, or export controls in available excerpts alongside noted class action filings with Milberg LLP on Mar 4, 2011."
+        },
+        "reasoning": {
+          "pl": "Brak barier eksportowych i ceł obniżył presję z poziomu szczytowych sporów z poprzednich lat do 2/5, ale trwające spory zbiorowe utrzymywały mieszany bilans.",
+          "en": "Lack of export barriers and tariffs lowered pressure from prior peak disputes to 2/5, while class litigation kept a mixed balance."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA Annual Revenue History",
+            "publisher": "Tally",
+            "year": "2026",
+            "url": "https://tallycatalog.com/c/nvidia/annual-revenue",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "NVDA 2012 Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2012",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581012000013/nvda-2012x10k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2012": {
+      "score": 2,
+      "impactDirection": "mixed",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Raport Form 10-K za FY2012 (zakończony 29 stycznia 2012 r.) odnotowywał kontynuację postępowań zbiorowych, w których 4 marca 2011 r. NVIDIA i pełnomocnicy złożyli sprzeciwy procesowe. W dostępnych wyciągach z FY2012 nie odnotowano ceł, regulacji AI ani ograniczeń eksportowych wpływających na sprzedaż.",
+        "en": "The FY2012 Form 10-K (ended January 29, 2012) noted ongoing class action proceedings where NVIDIA and counsel filed procedural objections on March 4, 2011. Available FY2012 excerpts show no tariffs, AI rules, or export controls affecting sales."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2012 kontynuacja postępowań zbiorowych (sprzeciwy procesowe z 4.03.2011 r.) oraz brak ceł lub ograniczeń eksportowych w dostępnych wyciągach.",
+          "en": "In FY2012, ongoing class actions (procedural objections filed Mar 4, 2011) and no tariffs or export restrictions in available excerpts."
+        },
+        "reasoning": {
+          "pl": "Brak restrykcji eksportowych i ceł wspierał działalność, podczas gdy toczące się postępowania zbiorowe utrzymywały niską/umiarkowaną ocenę 2/5 i mieszany wpływ.",
+          "en": "Absence of export restrictions and tariffs aided operations, while ongoing class actions kept a low-to-moderate 2/5 score and mixed impact."
+        },
+        "sources": [
+          {
+            "title": "NVDA 2012 Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2012",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581012000013/nvda-2012x10k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2013": {
+      "score": 1,
+      "impactDirection": "helps",
+      "yoyDelta": -1,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Zgromadzone wyciągi z dokumentów za FY2013 nie wskazują na żadne restrykcje eksportowe, taryfy celne ani ingerencje antymonopolowe obciążające działalność spółki. Niskie nasycenie barierami administracyjnymi w tym okresie uzasadnia minimalną ocenę ryzyka regulacyjnego.",
+        "en": "Collected filing excerpts for FY2013 show no export restrictions, tariffs, or antitrust interventions weighing on the company. Minimal administrative barriers in this period support the lowest regulatory risk score."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2013 brak restrykcji eksportowych, taryf celnych ani ingerencji antymonopolowych w dostępnych wyciągach ze sprawozdań.",
+          "en": "In FY2013, no export restrictions, tariffs, or antitrust interventions in available filing excerpts."
+        },
+        "reasoning": {
+          "pl": "Brak istotnych barier regulacyjnych, celnych czy antymonopolowych w tym okresie oznaczał minimalną presję (1/5) i korzystny wpływ.",
+          "en": "Lack of material regulatory, tariff, or antitrust barriers in this period meant minimal pressure (1/5) and a helpful impact."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA Annual Revenue History",
+            "publisher": "Tally",
+            "year": "2026",
+            "url": "https://tallycatalog.com/c/nvidia/annual-revenue",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "NVDA 2014 Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2014",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581014000030/nvda-2014x10k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2014": {
+      "score": 1,
+      "impactDirection": "helps",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Dostępne wyciągi z raportu Form 10-K za FY2014 (zakończony 26 stycznia 2014 r.) nie odnotowują kontroli eksportu, ceł ani barier rządowych ograniczających dostęp do rynków zagranicznych. We wrześniu 2013 r. (w trakcie FY2014) funkcję CFO objęła Colette Kress.",
+        "en": "Available FY2014 Form 10-K excerpts (ended January 26, 2014) note no export controls, tariffs, or government barriers limiting access to foreign markets. In September 2013 (during FY2014), Colette Kress became CFO."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2014 brak kontroli eksportu, ceł lub barier rządowych w wyciągach Form 10-K oraz objęcie funkcji CFO przez Colette Kress we wrześniu 2013 r.",
+          "en": "In FY2014, no export controls, tariffs, or government barriers in Form 10-K excerpts and Colette Kress becoming CFO in September 2013."
+        },
+        "reasoning": {
+          "pl": "Swobodny dostęp do rynków zagranicznych bez ceł i kontroli eksportu utrzymywał minimalną presję regulacyjną (1/5) i korzystny kierunek.",
+          "en": "Open foreign market access without tariffs or export controls kept regulatory pressure minimal (1/5) with a helpful direction."
+        },
+        "sources": [
+          {
+            "title": "NVDA 2014 Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2014",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581014000030/nvda-2014x10k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2015": {
+      "score": 1,
+      "impactDirection": "helps",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W dostępnych wyciągach z raportu Form 10-K za okres zakończony 25 stycznia 2015 r. (FY2015) nie odnotowano ceł, barier antymonopolowych ani ograniczeń eksportowych wpływających na wynik spółki. Otoczenie regulacyjne pozostawało neutralne i nie ograniczało międzynarodowej ekspansji.",
+        "en": "In available Form 10-K excerpts for the period ended January 25, 2015 (FY2015), no tariffs, antitrust barriers, or export restrictions affected results. The regulatory environment remained neutral and did not constrain international expansion."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2015 (okres zakończony 25.01.2015 r.) brak ceł, barier antymonopolowych ani ograniczeń eksportowych wpływających na wynik w dostępnych wyciągach Form 10-K.",
+          "en": "In FY2015 (period ended Jan 25, 2015), no tariffs, antitrust barriers, or export limits affecting results in available Form 10-K excerpts."
+        },
+        "reasoning": {
+          "pl": "Neutralne otoczenie regulacyjne bez barier eksportowych i celnych wspierało odbicie przychodów o 13,3% przy ocenie 1/5.",
+          "en": "A neutral regulatory backdrop without export or tariff barriers supported the 13.3% revenue rebound at a 1/5 score."
+        },
+        "sources": [
+          {
+            "title": "NVDA 2015 Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2015",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581015000036/nvda-2015x10k.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2016": {
+      "score": 1,
+      "impactDirection": "helps",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Sprawozdania za FY2016 nie rejestrują barier eksportowych, ceł ani interwencji antymonopolowych ograniczających sprzedaż w którymkolwiek segmencie. Stabilność regulacyjna pozwoliła spółce zadeklarować zwrot ok. 1,0 mld USD dla akcjonariuszy w FY2017 poprzez dywidendy i skup akcji.",
+        "en": "FY2016 filings show no export barriers, tariffs, or antitrust interventions constraining sales across any segment. Regulatory stability enabled returning roughly $1.0B to shareholders in FY2017 via dividends and share buybacks."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2016 brak barier eksportowych, ceł i interwencji antymonopolowych oraz plan zwrotu ok. 1,0 mld USD akcjonariuszom w FY2017.",
+          "en": "In FY2016, no export barriers, tariffs, or antitrust interventions alongside plans to return ~$1.0B to shareholders in FY2017."
+        },
+        "reasoning": {
+          "pl": "Brak ograniczeń regulacyjnych i stabilność operacyjna wspierały zwroty kapitału dla akcjonariuszy przy niskim ryzyku regulacyjnym (1/5).",
+          "en": "Absence of regulatory limits and operational stability supported shareholder capital returns at low regulatory risk (1/5)."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA Announces Financial Results for Q4 and FY2016",
+            "publisher": "NVIDIA Newsroom",
+            "year": "2016",
+            "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-the-fourth-quarter-and-fiscal-2016",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2017": {
+      "score": 1,
+      "impactDirection": "helps",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Dostępne źródła za okres zakończony 29 stycznia 2017 r. (FY2017) nie wykazują presji regulacyjnej, ceł ani ograniczeń eksportowych. Kapitalizacja rynkowa spółki osiągnęła na koniec FY2017 poziom 65,8 mld USD w warunkach swobodnego dostępu do rynków globalnych.",
+        "en": "Available sources for the period ended January 29, 2017 (FY2017) show no regulatory pressure, tariffs, or export controls. Market capitalization reached $65.8B at FY2017-end amid open access to global markets."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2017 brak presji regulacyjnej, ceł lub ograniczeń eksportowych w dostępnych źródłach oraz kapitalizacja 65,8 mld USD na koniec okresu.",
+          "en": "In FY2017, no regulatory pressure, tariffs, or export controls in available sources and $65.8B market cap at period-end."
+        },
+        "reasoning": {
+          "pl": "Swobodny dostęp do rynków globalnych bez barier regulacyjnych sprzyjał wzrostowi skali i wyceny (ocena 1/5, wpływ korzystny).",
+          "en": "Open global market access without regulatory barriers supported scale and valuation growth (1/5 score, helpful impact)."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA (NVDA) Financials",
+            "publisher": "CoreStock",
+            "year": "2026",
+            "url": "https://corestock.io/company/NVDA",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    },
+    "2018": {
+      "score": 1,
+      "impactDirection": "helps",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Zgromadzone dane sprawozdawcze dla okresu zakończonego 28 stycznia 2018 r. (FY2018) nie dokumentują żadnych ceł, sankcji eksportowych ani postępowań antymonopolowych obciążających wyniki. Wycena rynkowa NVIDII na koniec FY2018 sięgnęła 147 mld USD bez zidentyfikowanych zakłóceń regulacyjnych.",
+        "en": "Collected filing data for the period ended January 28, 2018 (FY2018) documents no tariffs, export sanctions, or antitrust proceedings weighing on results. Market valuation reached $147B at FY2018-end with no identified regulatory disruptions."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2018 brak ceł, sankcji eksportowych ani postępowań antymonopolowych obciążających wyniki oraz wycena 147 mld USD na koniec okresu.",
+          "en": "In FY2018, no tariffs, export sanctions, or antitrust proceedings weighing on results and a $147B valuation at period-end."
+        },
+        "reasoning": {
+          "pl": "Brak obciążeń celnych, sankcyjnych czy antymonopolowych w FY2018 utrzymywał minimalną presję regulacyjną (1/5) i korzystny wpływ.",
+          "en": "Absence of tariff, sanction, or antitrust burdens in FY2018 kept regulatory pressure minimal (1/5) and impact helpful."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA (NVDA) Financials",
+            "publisher": "CoreStock",
+            "year": "2026",
+            "url": "https://corestock.io/company/NVDA",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    },
+    "2019": {
+      "score": 1,
+      "impactDirection": "helps",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W materiałach z okresu zakończonego 27 stycznia 2019 r. (FY2019) nie udokumentowano wpływu ceł, kontroli eksportu ani ingerencji rządowych na przychody lub marże. Odnotowany na koniec roku spadek kapitalizacji do 97,1 mld USD nie wiązał się z sankcjami regulacyjnymi w dostępnych źródłach.",
+        "en": "Materials for the period ended January 27, 2019 (FY2019) document no impact from tariffs, export controls, or government intervention on revenue or margins. The year-end market cap pullback to $97.1B was not tied to regulatory sanctions in available sources."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2019 brak wpływu ceł, kontroli eksportu lub ingerencji rządowych na przychody/marże w dostępnych materiałach; kapitalizacja na koniec roku 97,1 mld USD.",
+          "en": "In FY2019, no documented tariff, export control, or government intervention impact on revenue/margins in available materials; year-end market cap $97.1B."
+        },
+        "reasoning": {
+          "pl": "Brak ingerencji rządowych czy kontroli eksportu w FY2019 utrzymywał ocenę ryzyka regulacyjnego na najniższym poziomie 1/5.",
+          "en": "Lack of government intervention or export controls in FY2019 kept regulatory risk at the lowest 1/5 level."
+        },
+        "sources": [
+          {
+            "title": "NVIDIA (NVDA) Financials",
+            "publisher": "CoreStock",
+            "year": "2026",
+            "url": "https://corestock.io/company/NVDA",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    },
+    "2020": {
+      "score": 2,
+      "impactDirection": "mixed",
+      "yoyDelta": 1,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Dostępne wyciągi z Form 10-K za FY2020 (zakończony 26 stycznia 2020 r.) nie rejestrują bezpośrednich kontroli eksportu ani kar regulacyjnych ograniczających bieżącą działalność. Skala spółki i przygotowania do strategicznych akwizycji w centrach danych zwiększały jednak ekspozycję na nadchodzący nadzór antymonopolowy.",
+        "en": "Available FY2020 Form 10-K excerpts (ended January 26, 2020) show no direct export controls or regulatory penalties restricting ongoing operations. Still, company scale and preparations for strategic data center acquisitions raised exposure to upcoming antitrust scrutiny."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2020 brak bezpośrednich kontroli eksportu lub kar w dostępnych wyciągach Form 10-K przy rosnącej skali i planach akwizycyjnych w centrach danych.",
+          "en": "In FY2020, no direct export controls or penalties in available Form 10-K excerpts amid growing scale and data center acquisition plans."
+        },
+        "reasoning": {
+          "pl": "Brak bieżących ograniczeń eksportowych był korzystny, ale przygotowania do dużych przejęć w centrach danych podnosiły czujność antymonopolową (ocena 2/5).",
+          "en": "Lack of current export limits was helpful, while preparing large data center deals raised antitrust vigilance (2/5 score)."
+        },
+        "sources": [
+          {
+            "title": "FY2020 Form 10-K",
+            "publisher": "SEC EDGAR",
+            "year": "2020",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581020000010/nvda-2020x10k.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "NVIDIA (NVDA) Financials",
+            "publisher": "CoreStock",
+            "year": "2026",
+            "url": "https://corestock.io/company/NVDA",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    },
+    "2021": {
+      "score": 3,
+      "impactDirection": "mixed",
+      "yoyDelta": 1,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Zgoda regulacyjna na przejęcie Mellanox w FY2021 została obwarowana sześcioletnimi zobowiązaniami behawioralnymi w zakresie kompatybilności i warunków dostępu, co odnotowano w opracowaniach OECD. Równolegle planowane przejęcie spółki Arm o wartości 40 mld USD uruchomiło intensywną kontrolę organów konkurencji.",
+        "en": "Regulatory approval for the Mellanox deal in FY2021 carried six-year behavioral commitments on compatibility and access terms, as noted in OECD work. In parallel, the planned $40B acquisition of Arm triggered intense scrutiny from competition authorities."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2021 6-letnie zobowiązania behawioralne po przejęciu Mellanox (wg OECD) oraz intensywna kontrola organów konkurencji wobec planowanego zakupu Arm za 40 mld USD.",
+          "en": "In FY2021, six-year behavioral commitments after Mellanox (per OECD) and intense competition-authority scrutiny over the planned $40B Arm acquisition."
+        },
+        "reasoning": {
+          "pl": "Zobowiązania behawioralne ws. Mellanox i zaostrzona kontrola fuzji z Arm podniosły presję regulacyjną do 3/5 z mieszanym bilansem.",
+          "en": "Mellanox behavioral commitments and heightened scrutiny on the Arm deal lifted regulatory pressure to 3/5 with a mixed balance."
+        },
+        "sources": [
+          {
+            "title": "Competition in Artificial Intelligence Infrastructure",
+            "publisher": "OECD",
+            "year": "2025",
+            "url": "https://one.oecd.org/document/DAF/COMP%282025%2911/en/pdf?utm_source=openai",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "How Many Employees Does Nvidia Have?",
+            "publisher": "Bebop.ai",
+            "year": "2026",
+            "url": "https://bebop.ai/companies/nvidia-employees",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    },
+    "2022": {
+      "score": 4,
+      "impactDirection": "hurts",
+      "yoyDelta": 1,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "Zdecydowany sprzeciw organów antymonopolowych w Stanach Zjednoczonych, Wielkiej Brytanii i Unii Europejskiej doprowadził w FY2022 do fiaska transakcji przejęcia Arm od SoftBanku za 40 mld USD, co odzwierciedlono w raporcie Form 10-K. Przeszkody regulacyjne stały się jednym z głównych ograniczeń strategii integracji pionowej.",
+        "en": "Strong opposition from antitrust regulators in the US, UK, and EU led to the collapse of the $40B Arm acquisition from SoftBank in FY2022, as reflected in the Form 10-K. Regulatory hurdles became a major constraint on NVIDIA's vertical integration strategy."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2022 upadek przejęcia Arm od SoftBanku za 40 mld USD po sprzeciwie organów antymonopolowych w USA, Wielkiej Brytanii i UE (wg Form 10-K).",
+          "en": "In FY2022, collapse of the $40B Arm acquisition from SoftBank following US, UK, and EU antitrust opposition (per Form 10-K)."
+        },
+        "reasoning": {
+          "pl": "Zablokowanie transakcji Arm za 40 mld USD przez regulatorów w USA, Wielkiej Brytanii i UE podniosło presję regulacyjną do 4/5 z niekorzystnym wpływem.",
+          "en": "US, UK, and EU regulators blocking the $40B Arm deal lifted regulatory pressure to 4/5 with an adverse impact."
+        },
+        "sources": [
+          {
+            "title": "Competition in Artificial Intelligence Infrastructure",
+            "publisher": "OECD",
+            "year": "2025",
+            "url": "https://one.oecd.org/document/DAF/COMP%282025%2911/en/pdf?utm_source=openai",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "How Many Employees Does Nvidia Have?",
+            "publisher": "Bebop.ai",
+            "year": "2026",
+            "url": "https://bebop.ai/companies/nvidia-employees",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    },
+    "2023": {
+      "score": 5,
+      "impactDirection": "hurts",
+      "yoyDelta": 1,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W sierpniu 2022 r. (w trakcie FY2023) rząd USA ogłosił restrykcje eksportowe i wymogi licencyjne wobec Chin, a spółka zaksięgowała 1 353 mln USD kosztu zerwania umowy przejęcia Arm po sprzeciwie regulatorów z USA, Wielkiej Brytanii i UE. Wstrzymano też bezpośrednią sprzedaż do Rosji (54 mln USD kosztów) i przeniesiono część operacji/R&D poza Chiny.",
+        "en": "In August 2022 (during FY2023), the US government announced export restrictions and licensing rules targeting China, while NVIDIA recorded a $1,353M Arm termination cost after US, UK, and EU regulator opposition. Direct sales to Russia were halted ($54M restructuring/other charges) and some operations/R&D moved outside China."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2023: amerykańskie restrykcje eksportowe wobec Chin (VIII 2022), 1 353 mln USD kosztu zerwania umowy Arm, wstrzymanie sprzedaży do Rosji (54 mln USD) oraz przenoszenie operacji/R&D poza Chiny.",
+          "en": "In FY2023: US export controls on China (Aug 2022), $1,353M Arm termination charge, halting direct Russia sales ($54M charges), and shifting some operations/R&D outside China."
+        },
+        "reasoning": {
+          "pl": "Kontrole eksportowe wobec Chin, koszt zerwania umowy Arm (1 353 mln USD) i wyjście z Rosji wywindowały presję regulacyjno-geopolityczną na maksimum (5/5) z niekorzystnym wpływem.",
+          "en": "China export controls, the $1,353M Arm breakup charge, and halting Russia sales pushed regulatory/geopolitical pressure to maximum (5/5) with an adverse impact."
+        },
+        "sources": [
+          {
+            "title": "AI Chip Export Rules and the US–China Contest",
+            "publisher": "Clarigital",
+            "year": "2025",
+            "url": "https://www.clarigital.com/hardware/ai-chips/export-rules/",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "How Many Employees Does Nvidia Have?",
+            "publisher": "Bebop.ai",
+            "year": "2026",
+            "url": "https://bebop.ai/companies/nvidia-employees",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    },
+    "2024": {
+      "score": 4,
+      "impactDirection": "mixed",
+      "yoyDelta": -1,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W październiku 2023 r. (FY2024) władze USA zaostrzyły kontrole eksportu układów AI, zamykając luki w przepisach z 2022 r. i rozszerzając ograniczenia na kolejne państwa. Mimo restrykcji sprzedaż do Chin (wraz z Hongkongiem) osiągnęła w FY2024 poziom 12,33 mld USD (20,2% łącznych przychodów).",
+        "en": "In October 2023 (FY2024), US authorities tightened AI chip export controls, closing loopholes in the 2022 rules and expanding restrictions to more countries. Despite controls, sales to China (including Hong Kong) reached $12.33B in FY2024 (20.2% of total revenue)."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2024 zaostrzenie kontroli eksportu chipów AI przez USA (X 2023) przy sprzedaży do Chin i Hongkongu na poziomie 12,33 mld USD (20,2% przychodów).",
+          "en": "In FY2024, US tightening AI chip export controls (Oct 2023) alongside $12.33B in China and Hong Kong sales (20.2% of revenue)."
+        },
+        "reasoning": {
+          "pl": "Zaostrzenie kontroli eksportu w październiku 2023 r. utrzymywało wysoką presję geopolityczną (4/5), ale 12,33 mld USD sprzedaży w Chinach/HK równoważyło ten obraz (wpływ mieszany).",
+          "en": "Tightened October 2023 export controls kept geopolitical pressure high (4/5), while $12.33B in China/HK sales balanced the picture (mixed impact)."
+        },
+        "sources": [
+          {
+            "title": "AI Chip Export Rules and the US–China Contest",
+            "publisher": "Clarigital",
+            "year": "2025",
+            "url": "https://www.clarigital.com/hardware/ai-chips/export-rules/",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "NVIDIA FY2026 Form 10-K",
+            "publisher": "NVIDIA IR / SEC",
+            "year": "2026",
+            "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/q4/10K-NVDA.pdf",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2025": {
+      "score": 5,
+      "impactDirection": "hurts",
+      "yoyDelta": 1,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W grudniu 2024 r. rząd USA objął ograniczeniami pamięć HBM i dodał 140 chińskich podmiotów do czarnej listy, a w styczniu 2025 r. wydał regułę AI Diffusion dzielącą świat na trzy strefy dostępu do chipów AI. Pod koniec 2024 r. skontrolowano też malezyjską placówkę Megaspeed, mimo że sprzedaż do Chin i HK w FY2025 wyniosła 25,05 mld USD (19,2% przychodów).",
+        "en": "In December 2024, the US government restricted HBM memory and added 140 Chinese entities to a blacklist, followed in January 2025 by the AI Diffusion rule splitting the world into three AI chip access tiers. Late in 2024, Malaysia-based Megaspeed was also audited, even as China and HK sales reached $25.05B in FY2025 (19.2% of revenue)."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2025 ograniczenia na HBM i 140 chińskich podmiotów na liście (XII 2024), reguła AI Diffusion (I 2025), audyt Megaspeed oraz 25,05 mld USD sprzedaży w Chinach/HK (19,2%).",
+          "en": "In FY2025, HBM limits and 140 Chinese entities blacklisted (Dec 2024), AI Diffusion rule (Jan 2025), Megaspeed audit, and $25.05B China/HK sales (19.2%)."
+        },
+        "reasoning": {
+          "pl": "Ograniczenia na pamięć HBM, czarna lista 140 podmiotów i reguła AI Diffusion podniosły presję regulacyjno-geopolityczną do maksimum (5/5) z niekorzystnym wpływem.",
+          "en": "HBM restrictions, 140 blacklisted entities, and the AI Diffusion rule lifted regulatory/geopolitical pressure to maximum (5/5) with an adverse impact."
+        },
+        "sources": [
+          {
+            "title": "AI Chip Export Rules and the US–China Contest",
+            "publisher": "Clarigital",
+            "year": "2025",
+            "url": "https://www.clarigital.com/hardware/ai-chips/export-rules/",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "How Many Employees Does Nvidia Have?",
+            "publisher": "Bebop.ai",
+            "year": "2026",
+            "url": "https://bebop.ai/companies/nvidia-employees",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "NVIDIA Announces Financial Results for Q4 and FY2026",
+            "publisher": "SEC / NVIDIA",
+            "year": "2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2026": {
+      "score": 5,
+      "impactDirection": "hurts",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W kwietniu 2025 r. (Q1 FY2026) amerykańskie biuro BIS nałożyło bezterminowy wymóg licencyjny na układy H20 dla Chin, co wywołało odpis 4,5 mld USD w Q1 i zapis w Form 10-K o „skutecznym wykluczeniu” z chińskiego rynku centrów danych. Mimo odwołania AI Diffusion w maju 2025 r. sprzedaż do Chin/HK spadła do 19,68 mld USD (9,1%), a w styczniu 2026 r. pojawiło się 25% cło importowe na wybrane układy.",
+        "en": "In April 2025 (Q1 FY2026), the US BIS imposed an indefinite license rule on H20 chips for China, causing a $4.5B Q1 write-down and a Form 10-K note of being 'effectively excluded' from China's data center market. Despite AI Diffusion being rescinded in May 2025, China/HK sales fell to $19.68B (9.1%), and a 25% US import tariff on select chips followed in January 2026."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W FY2026 wymóg licencyjny BIS na H20 dla Chin (IV 2025; odpis 4,5 mld USD w Q1), spadek sprzedaży w Chinach/HK do 19,68 mld USD (9,1%) oraz 25% cło importowe w USA (I 2026).",
+          "en": "In FY2026, BIS H20 license rule for China (Apr 2025; $4.5B Q1 write-down), China/HK sales falling to $19.68B (9.1%), and 25% US import tariff (Jan 2026)."
+        },
+        "reasoning": {
+          "pl": "Odpis 4,5 mld USD po restrykcjach na H20, spadek udziału Chin/HK do 9,1% oraz cło 25% utrwalały maksymalną presję regulacyjno-geopolityczną (5/5) i niekorzystny wpływ.",
+          "en": "The $4.5B H20 write-down, China/HK share dropping to 9.1%, and the 25% tariff sustained peak regulatory/geopolitical pressure (5/5) and adverse impact."
+        },
+        "sources": [
+          {
+            "title": "AI Chip Export Rules and the US–China Contest",
+            "publisher": "Clarigital",
+            "year": "2025",
+            "url": "https://www.clarigital.com/hardware/ai-chips/export-rules/",
+            "isExternalToNvidia": true
+          },
+          {
+            "title": "NVIDIA FY2026 Form 10-K",
+            "publisher": "NVIDIA IR / SEC",
+            "year": "2026",
+            "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/q4/10K-NVDA.pdf",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "CFO Commentary on Third Quarter Fiscal 2027 Results",
+            "publisher": "SEC EDGAR",
+            "year": "2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "NVIDIA Announces Financial Results for Q4 and FY2026",
+            "publisher": "SEC / NVIDIA",
+            "year": "2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm",
+            "isExternalToNvidia": false
+          }
+        ]
+      }
+    },
+    "2027": {
+      "score": 5,
+      "impactDirection": "hurts",
+      "yoyDelta": 0,
+      "jumpJustification": {
+        "pl": "",
+        "en": ""
+      },
+      "rationale": {
+        "pl": "W Q3 FY2027 dostawy Hopper do Chin wyniosły zaledwie 2,4 mld USD, prognoza na Q4 nie zakłada przychodów Data Center z Chin, ogłoszono nowe restrykcje eksportowe w listopadzie 2026 r., a chmurom narzucono wymóg kierowania min. 51% usług poza Chiny. W listopadzie 2026 r. sprawa relacji Jensena Huanga z Huang Le (Megaspeed) wywołała śledztwa FBI i komisji Izby Reprezentantów oraz powołanie komitetu ds. bezpieczeństwa narodowego.",
+        "en": "In Q3 FY2027, Hopper shipments to China totaled just $2.4B, Q4 guidance assumes zero China Data Center revenue, fresh export restrictions came in November 2026, and cloud providers faced a rule directing at least 51% of capacity outside China. In November 2026, scrutiny over Jensen Huang ties to Huang Le (Megaspeed) triggered FBI and House committee probes and a national security committee."
+      },
+      "auditTrail": {
+        "keyFact": {
+          "pl": "W Q3/Q4 FY2027: 2,4 mld USD dostaw Hopper do Chin w Q3, brak przychodów Data Center z Chin w prognozie Q4, nowe restrykcje eksportowe (XI 2026), wymóg >=51% poza Chinami oraz śledztwa FBI i komisji Izby Reprezentantów.",
+          "en": "In Q3/Q4 FY2027: $2.4B Q3 Hopper shipments to China, zero China Data Center revenue in Q4 guidance, fresh export controls (Nov 2026), >=51% non-China rule, and FBI and House committee probes."
+        },
+        "reasoning": {
+          "pl": "Zaostrzenie kontroli eksportu, zerowa prognoza sprzedaży Data Center w Chinach na Q4 oraz śledztwa FBI i komisji Izby Reprezentantów utrzymują presję regulacyjno-geopolityczną na poziomie 5/5 z niekorzystnym wpływem.",
+          "en": "Tightened export controls, zero China Data Center revenue in Q4 guidance, and FBI and House committee probes keep regulatory/geopolitical pressure at 5/5 with an adverse impact."
+        },
+        "sources": [
+          {
+            "title": "CFO Commentary on Third Quarter Fiscal 2027 Results",
+            "publisher": "SEC EDGAR",
+            "year": "2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+            "publisher": "NVIDIA Investor Relations",
+            "year": "2026",
+            "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+            "isExternalToNvidia": false
+          },
+          {
+            "title": "Nvidia CEO Jensen Huang pulls off an unlikely comeback in just 11 days",
+            "publisher": "AP News",
+            "year": "2026",
+            "url": "https://apnews.com/article/nvidia-jensen-huang-chips-china-ai-fce355eac6dd81677f3005578c5c8ca4",
+            "isExternalToNvidia": true
+          }
+        ]
+      }
+    }
+  }
+}
