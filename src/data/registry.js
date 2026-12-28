@@ -5,6 +5,9 @@ import nvdaSubstitutes from './companies/nvda-substitutes.json';
 import nvdaSuppliers from './companies/nvda-suppliers.json';
 import nvdaComplementors from './companies/nvda-complementors.json';
 import nvdaRegulation from './companies/nvda-regulation.json';
+import nvdaRivalry from './companies/nvda-rivalry.json';
+import nvdaBuyers from './companies/nvda-buyers.json';
+import nvdaNewEntrants from './companies/nvda-new-entrants.json';
 import spot from './companies/spot.json';
 import rya from './companies/rya.json';
 
@@ -38,6 +41,18 @@ const REGULATION_BY_COMPANY = {
   [nvda.id]: nvdaRegulation.years || {}
 };
 
+const RIVALRY_BY_COMPANY = {
+  [nvda.id]: nvdaRivalry.years || {}
+};
+
+const BUYERS_BY_COMPANY = {
+  [nvda.id]: nvdaBuyers.years || {}
+};
+
+const NEW_ENTRANTS_BY_COMPANY = {
+  [nvda.id]: nvdaNewEntrants.years || {}
+};
+
 export function getCompanyById(id) {
   return COMPANIES.find((c) => c.id === id) || COMPANIES[0];
 }
@@ -50,15 +65,32 @@ export function getExtendedForcesForYear(companyId, year) {
   const supEntry = SUPPLIERS_BY_COMPANY[companyId]?.[yearKey];
   const compEntry = COMPLEMENTORS_BY_COMPANY[companyId]?.[yearKey];
   const regEntry = REGULATION_BY_COMPANY[companyId]?.[yearKey];
+  const rivEntry = RIVALRY_BY_COMPANY[companyId]?.[yearKey];
+  const buyEntry = BUYERS_BY_COMPANY[companyId]?.[yearKey];
+  const newEntry = NEW_ENTRANTS_BY_COMPANY[companyId]?.[yearKey];
 
-  if (!techEntry && !endUserEntry && !subEntry && !supEntry && !compEntry && !regEntry) return null;
-
+  if (
+    !techEntry &&
+    !endUserEntry &&
+    !subEntry &&
+    !supEntry &&
+    !compEntry &&
+    !regEntry &&
+    !rivEntry &&
+    !buyEntry &&
+    !newEntry
+  ) {
+    return null;
+}
   return {
     ...(techEntry ? { technology: techEntry } : {}),
     ...(endUserEntry ? { endUser: endUserEntry } : {}),
     ...(subEntry ? { substitutes: subEntry } : {}),
     ...(supEntry ? { suppliers: supEntry } : {}),
     ...(compEntry ? { complementors: compEntry } : {}),
-    ...(regEntry ? { regulation: regEntry } : {})
+    ...(regEntry ? { regulation: regEntry } : {}),
+    ...(rivEntry ? { rivalry: rivEntry } : {}),
+    ...(buyEntry ? { buyers: buyEntry } : {}),
+    ...(newEntry ? { newEntrants: newEntry } : {})
   };
 }
